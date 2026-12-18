@@ -1,7 +1,7 @@
 {
   "schema": "naver-blog-ops-v2",
-  "run_id": "20261218T113204+0900-mobile",
-  "captured_at_kst": "2026-12-18T11:36:59.875291+09:00",
+  "run_id": "20261218T194117+0900-mobile",
+  "captured_at_kst": "2026-12-18T19:46:22.063350+09:00",
   "freshness_minutes": 45,
   "collector": {
     "kind": "playwright_mobile_emulation",
@@ -35,13 +35,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:32:04.852989+09:00",
+          "observed_at": "2026-12-18T19:41:17.648259+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=KT%EB%B0%94%EB%A1%9C%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "a388eb6b8c461aef0bec8c531406d049964bf2c5a1722be1989b643d49a5ab2a",
+            "screenshot_sha256": "9f042002a1f0b5dc171e896940167841908ec6faa4fa998492c6ee874fb9254a",
             "screenshot_artifact_name": "kt바로유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -55,13 +55,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:04.852989+09:00",
+          "observed_at": "2026-12-18T19:41:17.648259+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=KT%EB%B0%94%EB%A1%9C%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "a388eb6b8c461aef0bec8c531406d049964bf2c5a1722be1989b643d49a5ab2a",
+            "screenshot_sha256": "9f042002a1f0b5dc171e896940167841908ec6faa4fa998492c6ee874fb9254a",
             "screenshot_artifact_name": "kt바로유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -73,37 +73,37 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "telecom-ntelecom",
-              "post_id": "224520852192",
-              "post_url": "https://blog.naver.com/telecom-ntelecom/224520852192",
+              "blog_id": "phone0719",
+              "post_id": "224519310762",
+              "post_url": "https://blog.naver.com/phone0719/224519310762",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "cslee054",
-              "post_id": "224521394720",
-              "post_url": "https://blog.naver.com/cslee054/224521394720",
+              "blog_id": "ntelecom3055",
+              "post_id": "224521806542",
+              "post_url": "https://blog.naver.com/ntelecom3055/224521806542",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "dashpop9",
-              "post_id": "224520772892",
-              "post_url": "https://blog.naver.com/dashpop9/224520772892",
+              "blog_id": "successful1510",
+              "post_id": "224521882538",
+              "post_url": "https://blog.naver.com/successful1510/224521882538",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "bebephone",
-              "post_id": "224521334321",
-              "post_url": "https://blog.naver.com/bebephone/224521334321",
-              "owner": null
+              "blog_id": "esim99",
+              "post_id": "224521843687",
+              "post_url": "https://blog.naver.com/esim99/224521843687",
+              "owner": "영은"
             },
             {
               "rank": 5,
-              "blog_id": "ohmobile",
-              "post_id": "224521144027",
-              "post_url": "https://blog.naver.com/ohmobile/224521144027",
+              "blog_id": "littlepem000",
+              "post_id": "224521779432",
+              "post_url": "https://blog.naver.com/littlepem000/224521779432",
               "owner": null
             }
           ]
@@ -111,13 +111,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:04.852989+09:00",
+          "observed_at": "2026-12-18T19:41:17.648259+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=KT%EB%B0%94%EB%A1%9C%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "a388eb6b8c461aef0bec8c531406d049964bf2c5a1722be1989b643d49a5ab2a",
+            "screenshot_sha256": "9f042002a1f0b5dc171e896940167841908ec6faa4fa998492c6ee874fb9254a",
             "screenshot_artifact_name": "kt바로유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -138,48 +138,48 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "telecom-ntelecom",
-              "post_id": "224520852192",
-              "post_url": "https://blog.naver.com/telecom-ntelecom/224520852192",
+              "blog_id": "phone0719",
+              "post_id": "224519310762",
+              "post_url": "https://blog.naver.com/phone0719/224519310762",
               "owner": null,
               "feed_rank": 4,
-              "title": "GS25 편의점에서 산 바로유심, 집에서 KT 선불폰 셀프개통은 어떤 순서로 하면 될까?"
+              "title": "이마트24 편의점 바로유심으로 선불폰 개통은 어떻게 할까? 앤텔레콤 KT망으로 신청하는 방법"
             },
             {
               "rank": 2,
-              "blog_id": "cslee054",
-              "post_id": "224521394720",
-              "post_url": "https://blog.naver.com/cslee054/224521394720",
+              "blog_id": "ntelecom3055",
+              "post_id": "224521806542",
+              "post_url": "https://blog.naver.com/ntelecom3055/224521806542",
               "owner": null,
               "feed_rank": 5,
-              "title": "KT바로유심 개통, 편의점에서 사서 집에서 바로 쓸 수 있을까? 재고·가격·방법 총정리"
+              "title": "GS25, CU, 이마트24 KT 바로유심 선불폰 LTE459 데이터 무제한 시작하기"
             },
             {
               "rank": 3,
-              "blog_id": "dashpop9",
-              "post_id": "224520772892",
-              "post_url": "https://blog.naver.com/dashpop9/224520772892",
+              "blog_id": "successful1510",
+              "post_id": "224521882538",
+              "post_url": "https://blog.naver.com/successful1510/224521882538",
               "owner": null,
               "feed_rank": 6,
-              "title": "KT바로유심 개통 방법, 유심번호 19자리 확인하고 NFC 교통카드까지 쓰는 법"
+              "title": "KT 선불폰 개통하려는데 바로유심만 준비하면 될까? 본인인증부터 온라인 신청까지"
             },
             {
               "rank": 4,
-              "blog_id": "bebephone",
-              "post_id": "224521334321",
-              "post_url": "https://blog.naver.com/bebephone/224521334321",
-              "owner": null,
+              "blog_id": "esim99",
+              "post_id": "224521843687",
+              "post_url": "https://blog.naver.com/esim99/224521843687",
+              "owner": "영은",
               "feed_rank": 7,
-              "title": "CU, GS25 편의점 유심 중 바로유심 구매 후 KT(케이티) 선불폰 비대면 개통 집에서 5분만에 하는 방법"
+              "title": "KT 바로유심 셀프개통 방법｜앤텔레콤 태블릿소유자회원번호부터 요금 충전까지"
             },
             {
               "rank": 5,
-              "blog_id": "ohmobile",
-              "post_id": "224521144027",
-              "post_url": "https://blog.naver.com/ohmobile/224521144027",
+              "blog_id": "littlepem000",
+              "post_id": "224521779432",
+              "post_url": "https://blog.naver.com/littlepem000/224521779432",
               "owner": null,
               "feed_rank": 8,
-              "title": "NFC 지원 KT 바로유심 선불폰 개통 앤텔레콤 396 무제한 요금제 온라인 신청 방법"
+              "title": "GS25 바로유심으로 KT선불폰 개통하는 방법, 편의점 구매부터 셀프신청까지"
             }
           ]
         }
@@ -208,13 +208,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:32:18.674055+09:00",
+          "observed_at": "2026-12-18T19:41:32.227739+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%B0%94%EB%A1%9C%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "c342c3571c03cce1894b09cae65419235fab0c8b72bc7f4ed51978a4b9c61a77",
+            "screenshot_sha256": "6a62ffaae73bad256b8c64d2203ef560e7f4006fe3962e7879a58675a761c913",
             "screenshot_artifact_name": "바로유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -228,13 +228,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:18.674055+09:00",
+          "observed_at": "2026-12-18T19:41:32.227739+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%B0%94%EB%A1%9C%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "c342c3571c03cce1894b09cae65419235fab0c8b72bc7f4ed51978a4b9c61a77",
+            "screenshot_sha256": "6a62ffaae73bad256b8c64d2203ef560e7f4006fe3962e7879a58675a761c913",
             "screenshot_artifact_name": "바로유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -246,51 +246,51 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "son1218_",
-              "post_id": "224521349024",
-              "post_url": "https://blog.naver.com/son1218_/224521349024",
-              "owner": null
+              "blog_id": "esim99",
+              "post_id": "224521843687",
+              "post_url": "https://blog.naver.com/esim99/224521843687",
+              "owner": "영은"
             },
             {
               "rank": 2,
-              "blog_id": "cslee054",
-              "post_id": "224521394720",
-              "post_url": "https://blog.naver.com/cslee054/224521394720",
+              "blog_id": "soyemobile_33",
+              "post_id": "224521805242",
+              "post_url": "https://blog.naver.com/soyemobile_33/224521805242",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "mani8102",
-              "post_id": "224521338995",
-              "post_url": "https://blog.naver.com/mani8102/224521338995",
+              "blog_id": "seungilmom2",
+              "post_id": "224521806037",
+              "post_url": "https://blog.naver.com/seungilmom2/224521806037",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "dashpop9",
-              "post_id": "224520772892",
-              "post_url": "https://blog.naver.com/dashpop9/224520772892",
+              "blog_id": "successful1510",
+              "post_id": "224521882538",
+              "post_url": "https://blog.naver.com/successful1510/224521882538",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "ksb10277",
-              "post_id": "224520789795",
-              "post_url": "https://blog.naver.com/ksb10277/224520789795",
-              "owner": null
+              "blog_id": "esim99_",
+              "post_id": "224521800120",
+              "post_url": "https://blog.naver.com/esim99_/224521800120",
+              "owner": "영은"
             }
           ]
         },
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:18.674055+09:00",
+          "observed_at": "2026-12-18T19:41:32.227739+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%B0%94%EB%A1%9C%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "c342c3571c03cce1894b09cae65419235fab0c8b72bc7f4ed51978a4b9c61a77",
+            "screenshot_sha256": "6a62ffaae73bad256b8c64d2203ef560e7f4006fe3962e7879a58675a761c913",
             "screenshot_artifact_name": "바로유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -311,48 +311,48 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "son1218_",
-              "post_id": "224521349024",
-              "post_url": "https://blog.naver.com/son1218_/224521349024",
-              "owner": null,
+              "blog_id": "esim99",
+              "post_id": "224521843687",
+              "post_url": "https://blog.naver.com/esim99/224521843687",
+              "owner": "영은",
               "feed_rank": 4,
-              "title": "이마트24 유심 개통 방법, KT 바로유심과 LG 모두의 원칩 선불폰 비교"
+              "title": "KT 바로유심 셀프개통 방법｜앤텔레콤 태블릿소유자회원번호부터 요금 충전까지"
             },
             {
               "rank": 2,
-              "blog_id": "cslee054",
-              "post_id": "224521394720",
-              "post_url": "https://blog.naver.com/cslee054/224521394720",
+              "blog_id": "soyemobile_33",
+              "post_id": "224521805242",
+              "post_url": "https://blog.naver.com/soyemobile_33/224521805242",
               "owner": null,
-              "feed_rank": 5,
-              "title": "KT바로유심 개통, 편의점에서 사서 집에서 바로 쓸 수 있을까? 재고·가격·방법 총정리"
+              "feed_rank": 6,
+              "title": "편의점에서 구매하는 KT 바로유심 가격과 앤텔레콤 선불폰 요금제 개통 방법"
             },
             {
               "rank": 3,
-              "blog_id": "mani8102",
-              "post_id": "224521338995",
-              "post_url": "https://blog.naver.com/mani8102/224521338995",
+              "blog_id": "seungilmom2",
+              "post_id": "224521806037",
+              "post_url": "https://blog.naver.com/seungilmom2/224521806037",
               "owner": null,
-              "feed_rank": 6,
-              "title": "KT 선불폰 개통 비용, 바로유심 포함 396과 459는 얼마 차이 날까요?"
+              "feed_rank": 7,
+              "title": "퇴근 후 GS25 바로유심 구매부터 KT 선불폰 셀프개통까지"
             },
             {
               "rank": 4,
-              "blog_id": "dashpop9",
-              "post_id": "224520772892",
-              "post_url": "https://blog.naver.com/dashpop9/224520772892",
+              "blog_id": "successful1510",
+              "post_id": "224521882538",
+              "post_url": "https://blog.naver.com/successful1510/224521882538",
               "owner": null,
-              "feed_rank": 7,
-              "title": "KT바로유심 개통 방법, 유심번호 19자리 확인하고 NFC 교통카드까지 쓰는 법"
+              "feed_rank": 8,
+              "title": "KT 선불폰 개통하려는데 바로유심만 준비하면 될까? 본인인증부터 온라인 신청까지"
             },
             {
               "rank": 5,
-              "blog_id": "ksb10277",
-              "post_id": "224520789795",
-              "post_url": "https://blog.naver.com/ksb10277/224520789795",
-              "owner": null,
-              "feed_rank": 8,
-              "title": "KT선불폰개통 방법, 바로유심 한 장 사서 집에서 끝내는 순서"
+              "blog_id": "esim99_",
+              "post_id": "224521800120",
+              "post_url": "https://blog.naver.com/esim99_/224521800120",
+              "owner": "영은",
+              "feed_rank": 9,
+              "title": "CU 편의점 KT 바로유심 8,800원 구매부터 앤텔레콤 셀프개통까지"
             }
           ]
         }
@@ -381,13 +381,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:32:31.475550+09:00",
+          "observed_at": "2026-12-18T19:41:45.417840+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=KT%EB%B0%94%EB%A1%9C%EC%9C%A0%EC%8B%AC+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "131d39a44141c95e9141eb6906367afeaf0007ca8324a13f7e9acd652a288db9",
+            "screenshot_sha256": "ec54b0a64c57334eda0efaaa33448f4814cb8067ade2086d89d4c92908f251b8",
             "screenshot_artifact_name": "kt바로유심-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -401,55 +401,55 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:31.475550+09:00",
+          "observed_at": "2026-12-18T19:41:45.417840+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=KT%EB%B0%94%EB%A1%9C%EC%9C%A0%EC%8B%AC+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "131d39a44141c95e9141eb6906367afeaf0007ca8324a13f7e9acd652a288db9",
+            "screenshot_sha256": "ec54b0a64c57334eda0efaaa33448f4814cb8067ade2086d89d4c92908f251b8",
             "screenshot_artifact_name": "kt바로유심-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 6
+            "feed_interleaved_cafe_cards": 7
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "cslee054",
-              "post_id": "224521394720",
-              "post_url": "https://blog.naver.com/cslee054/224521394720",
+              "blog_id": "phone0719",
+              "post_id": "224519310762",
+              "post_url": "https://blog.naver.com/phone0719/224519310762",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "telecom-ntelecom",
-              "post_id": "224520852192",
-              "post_url": "https://blog.naver.com/telecom-ntelecom/224520852192",
+              "blog_id": "successful1510",
+              "post_id": "224521882538",
+              "post_url": "https://blog.naver.com/successful1510/224521882538",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "baropick317",
-              "post_id": "224520647466",
-              "post_url": "https://blog.naver.com/baropick317/224520647466",
-              "owner": null
+              "blog_id": "esim99_",
+              "post_id": "224521800120",
+              "post_url": "https://blog.naver.com/esim99_/224521800120",
+              "owner": "영은"
             },
             {
               "rank": 4,
-              "blog_id": "ohmobile",
-              "post_id": "224521144027",
-              "post_url": "https://blog.naver.com/ohmobile/224521144027",
+              "blog_id": "seungilmom2",
+              "post_id": "224521806037",
+              "post_url": "https://blog.naver.com/seungilmom2/224521806037",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "yunwon2000",
-              "post_id": "224521294884",
-              "post_url": "https://blog.naver.com/yunwon2000/224521294884",
+              "blog_id": "littlepem000",
+              "post_id": "224521779432",
+              "post_url": "https://blog.naver.com/littlepem000/224521779432",
               "owner": null
             }
           ]
@@ -457,13 +457,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:31.475550+09:00",
+          "observed_at": "2026-12-18T19:41:45.417840+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=KT%EB%B0%94%EB%A1%9C%EC%9C%A0%EC%8B%AC+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "131d39a44141c95e9141eb6906367afeaf0007ca8324a13f7e9acd652a288db9",
+            "screenshot_sha256": "ec54b0a64c57334eda0efaaa33448f4814cb8067ade2086d89d4c92908f251b8",
             "screenshot_artifact_name": "kt바로유심-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -473,59 +473,59 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 11,
+              "ugc_cards": 12,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 1,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 6
+            "feed_interleaved_cafe_cards": 7
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "cslee054",
-              "post_id": "224521394720",
-              "post_url": "https://blog.naver.com/cslee054/224521394720",
+              "blog_id": "phone0719",
+              "post_id": "224519310762",
+              "post_url": "https://blog.naver.com/phone0719/224519310762",
               "owner": null,
               "feed_rank": 4,
-              "title": "KT바로유심 개통, 편의점에서 사서 집에서 바로 쓸 수 있을까? 재고·가격·방법 총정리"
+              "title": "이마트24 편의점 바로유심으로 선불폰 개통은 어떻게 할까? 앤텔레콤 KT망으로 신청하는 방법"
             },
             {
               "rank": 2,
-              "blog_id": "telecom-ntelecom",
-              "post_id": "224520852192",
-              "post_url": "https://blog.naver.com/telecom-ntelecom/224520852192",
+              "blog_id": "successful1510",
+              "post_id": "224521882538",
+              "post_url": "https://blog.naver.com/successful1510/224521882538",
               "owner": null,
               "feed_rank": 5,
-              "title": "GS25 편의점에서 산 바로유심, 집에서 KT 선불폰 셀프개통은 어떤 순서로 하면 될까?"
+              "title": "KT 선불폰 개통하려는데 바로유심만 준비하면 될까? 본인인증부터 온라인 신청까지"
             },
             {
               "rank": 3,
-              "blog_id": "baropick317",
-              "post_id": "224520647466",
-              "post_url": "https://blog.naver.com/baropick317/224520647466",
-              "owner": null,
+              "blog_id": "esim99_",
+              "post_id": "224521800120",
+              "post_url": "https://blog.naver.com/esim99_/224521800120",
+              "owner": "영은",
               "feed_rank": 6,
-              "title": "이마트24 바로유심으로 셀프개통할 수 있나요?"
+              "title": "CU 편의점 KT 바로유심 8,800원 구매부터 앤텔레콤 셀프개통까지"
             },
             {
               "rank": 4,
-              "blog_id": "ohmobile",
-              "post_id": "224521144027",
-              "post_url": "https://blog.naver.com/ohmobile/224521144027",
+              "blog_id": "seungilmom2",
+              "post_id": "224521806037",
+              "post_url": "https://blog.naver.com/seungilmom2/224521806037",
               "owner": null,
               "feed_rank": 7,
-              "title": "NFC 지원 KT 바로유심 선불폰 개통 앤텔레콤 396 무제한 요금제 온라인 신청 방법"
+              "title": "퇴근 후 GS25 바로유심 구매부터 KT 선불폰 셀프개통까지"
             },
             {
               "rank": 5,
-              "blog_id": "yunwon2000",
-              "post_id": "224521294884",
-              "post_url": "https://blog.naver.com/yunwon2000/224521294884",
+              "blog_id": "littlepem000",
+              "post_id": "224521779432",
+              "post_url": "https://blog.naver.com/littlepem000/224521779432",
               "owner": null,
               "feed_rank": 8,
-              "title": "GS25 편의점 KT 바로유심 구매 후 선불폰 개통 방법"
+              "title": "GS25 바로유심으로 KT선불폰 개통하는 방법, 편의점 구매부터 셀프신청까지"
             }
           ]
         }
@@ -548,13 +548,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:32:44.221384+09:00",
+          "observed_at": "2026-12-18T19:41:58.620870+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=LG%EB%AA%A8%EB%91%90%EC%9D%98+%EC%9B%90%EC%B9%A9",
             "viewport": "390x844",
-            "screenshot_sha256": "afd2e5fe41920d960d62fd04f9b45d0a6af040c87466dce0e12cfbdca996bbcb",
+            "screenshot_sha256": "dc3facf042426807530711987fcd4fcf1b28921c659a7f4de737c8b1ef0bcc08",
             "screenshot_artifact_name": "lg모두의-원칩.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -568,13 +568,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:44.221384+09:00",
+          "observed_at": "2026-12-18T19:41:58.620870+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=LG%EB%AA%A8%EB%91%90%EC%9D%98+%EC%9B%90%EC%B9%A9",
             "viewport": "390x844",
-            "screenshot_sha256": "afd2e5fe41920d960d62fd04f9b45d0a6af040c87466dce0e12cfbdca996bbcb",
+            "screenshot_sha256": "dc3facf042426807530711987fcd4fcf1b28921c659a7f4de737c8b1ef0bcc08",
             "screenshot_artifact_name": "lg모두의-원칩.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -586,37 +586,37 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "ysjsh3910",
-              "post_id": "224520290115",
-              "post_url": "https://blog.naver.com/ysjsh3910/224520290115",
+              "blog_id": "gloria57789",
+              "post_id": "224521551135",
+              "post_url": "https://blog.naver.com/gloria57789/224521551135",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "bebephone",
-              "post_id": "224521200181",
-              "post_url": "https://blog.naver.com/bebephone/224521200181",
+              "blog_id": "ntelecom3055",
+              "post_id": "224521861683",
+              "post_url": "https://blog.naver.com/ntelecom3055/224521861683",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "chunjepark2",
-              "post_id": "224521190495",
-              "post_url": "https://blog.naver.com/chunjepark2/224521190495",
+              "blog_id": "qblog89",
+              "post_id": "224521424920",
+              "post_url": "https://blog.naver.com/qblog89/224521424920",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "son1218_",
-              "post_id": "224521349024",
-              "post_url": "https://blog.naver.com/son1218_/224521349024",
+              "blog_id": "jjuny5687",
+              "post_id": "224521384969",
+              "post_url": "https://blog.naver.com/jjuny5687/224521384969",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "it_mama",
-              "post_id": "224520188622",
-              "post_url": "https://blog.naver.com/it_mama/224520188622",
+              "blog_id": "prepaid_666",
+              "post_id": "224521984430",
+              "post_url": "https://blog.naver.com/prepaid_666/224521984430",
               "owner": null
             }
           ]
@@ -624,13 +624,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:44.221384+09:00",
+          "observed_at": "2026-12-18T19:41:58.620870+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=LG%EB%AA%A8%EB%91%90%EC%9D%98+%EC%9B%90%EC%B9%A9",
             "viewport": "390x844",
-            "screenshot_sha256": "afd2e5fe41920d960d62fd04f9b45d0a6af040c87466dce0e12cfbdca996bbcb",
+            "screenshot_sha256": "dc3facf042426807530711987fcd4fcf1b28921c659a7f4de737c8b1ef0bcc08",
             "screenshot_artifact_name": "lg모두의-원칩.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -651,48 +651,48 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "ysjsh3910",
-              "post_id": "224520290115",
-              "post_url": "https://blog.naver.com/ysjsh3910/224520290115",
+              "blog_id": "gloria57789",
+              "post_id": "224521551135",
+              "post_url": "https://blog.naver.com/gloria57789/224521551135",
               "owner": null,
               "feed_rank": 3,
-              "title": "LG 선불폰 개통, 이마트24 모두의 유심 원칩 구매부터 비대면 신청까지"
+              "title": "선불폰 5G요금제, LG 모두의 유심 원칩 구입 후 개통"
             },
             {
               "rank": 2,
-              "blog_id": "bebephone",
-              "post_id": "224521200181",
-              "post_url": "https://blog.naver.com/bebephone/224521200181",
+              "blog_id": "ntelecom3055",
+              "post_id": "224521861683",
+              "post_url": "https://blog.naver.com/ntelecom3055/224521861683",
               "owner": null,
               "feed_rank": 4,
-              "title": "LG MVNO 모두의 원칩 유심 편의점에서 구매 후 엘지 선불폰 개통 신청하는 방법"
+              "title": "이마트24에서 LG 모두의 원칩 사고 나서 할 일, 5G 요금제 비대면 개통법"
             },
             {
               "rank": 3,
-              "blog_id": "chunjepark2",
-              "post_id": "224521190495",
-              "post_url": "https://blog.naver.com/chunjepark2/224521190495",
+              "blog_id": "qblog89",
+              "post_id": "224521424920",
+              "post_url": "https://blog.naver.com/qblog89/224521424920",
               "owner": null,
               "feed_rank": 5,
-              "title": "부산 선불유심 개통, 이마트24 모두의 원칩으로 LG 5G 선불폰 가입하기"
+              "title": "LG U+ 모두의 원칩 당일개통 준비물, 편의점에서 유심 구매하기 전에 인증서부터 챙기기"
             },
             {
               "rank": 4,
-              "blog_id": "son1218_",
-              "post_id": "224521349024",
-              "post_url": "https://blog.naver.com/son1218_/224521349024",
+              "blog_id": "jjuny5687",
+              "post_id": "224521384969",
+              "post_url": "https://blog.naver.com/jjuny5687/224521384969",
               "owner": null,
               "feed_rank": 6,
-              "title": "이마트24 유심 개통 방법, KT 바로유심과 LG 모두의 원칩 선불폰 비교"
+              "title": "모두의유심원칩 재사용 가능할까? 쓰던 LG유심으로 선불폰 개통하기 전 확인할 것"
             },
             {
               "rank": 5,
-              "blog_id": "it_mama",
-              "post_id": "224520188622",
-              "post_url": "https://blog.naver.com/it_mama/224520188622",
+              "blog_id": "prepaid_666",
+              "post_id": "224521984430",
+              "post_url": "https://blog.naver.com/prepaid_666/224521984430",
               "owner": null,
               "feed_rank": 7,
-              "title": "LG 선불폰 셀프개통 방법 모두의 원칩 다이소 유심 가격 및 앤텔레콤 L망 요금제 비교"
+              "title": "LG모두의원칩 구매 가능 편의점은? 엘지 원칩 개통사이트"
             }
           ]
         }
@@ -717,13 +717,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:32:56.735839+09:00",
+          "observed_at": "2026-12-18T19:42:11.830514+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%AA%A8%EB%91%90%EC%9D%98+%EC%9B%90%EC%B9%A9",
             "viewport": "390x844",
-            "screenshot_sha256": "1f650165e53dab4b37dd90c391ba5d7e1468faa10444f91fc9f1d4dc71ca9fcc",
+            "screenshot_sha256": "a2bb85c66e655dd3e2619f2eadf8ad3809e6ccb0aa41273232e2c44f8ba74ce7",
             "screenshot_artifact_name": "모두의-원칩.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -737,55 +737,55 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:56.735839+09:00",
+          "observed_at": "2026-12-18T19:42:11.830514+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%AA%A8%EB%91%90%EC%9D%98+%EC%9B%90%EC%B9%A9",
             "viewport": "390x844",
-            "screenshot_sha256": "1f650165e53dab4b37dd90c391ba5d7e1468faa10444f91fc9f1d4dc71ca9fcc",
+            "screenshot_sha256": "a2bb85c66e655dd3e2619f2eadf8ad3809e6ccb0aa41273232e2c44f8ba74ce7",
             "screenshot_artifact_name": "모두의-원칩.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 8
+            "feed_interleaved_cafe_cards": 9
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "ysjsh3910",
-              "post_id": "224520290115",
-              "post_url": "https://blog.naver.com/ysjsh3910/224520290115",
-              "owner": null
+              "blog_id": "esim99_",
+              "post_id": "224521785538",
+              "post_url": "https://blog.naver.com/esim99_/224521785538",
+              "owner": "영은"
             },
             {
               "rank": 2,
-              "blog_id": "son1218_",
-              "post_id": "224521349024",
-              "post_url": "https://blog.naver.com/son1218_/224521349024",
+              "blog_id": "goodmobile3061",
+              "post_id": "224521783531",
+              "post_url": "https://blog.naver.com/goodmobile3061/224521783531",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "usimhi-",
-              "post_id": "224520342313",
-              "post_url": "https://blog.naver.com/usimhi-/224520342313",
+              "blog_id": "sunbulgo",
+              "post_id": "224521779058",
+              "post_url": "https://blog.naver.com/sunbulgo/224521779058",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "chunjepark2",
-              "post_id": "224521190495",
-              "post_url": "https://blog.naver.com/chunjepark2/224521190495",
+              "blog_id": "jjuny5687",
+              "post_id": "224521384969",
+              "post_url": "https://blog.naver.com/jjuny5687/224521384969",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "bebephone",
-              "post_id": "224521200181",
-              "post_url": "https://blog.naver.com/bebephone/224521200181",
+              "blog_id": "gloria57789",
+              "post_id": "224521551135",
+              "post_url": "https://blog.naver.com/gloria57789/224521551135",
               "owner": null
             }
           ]
@@ -793,13 +793,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:56.735839+09:00",
+          "observed_at": "2026-12-18T19:42:11.830514+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%AA%A8%EB%91%90%EC%9D%98+%EC%9B%90%EC%B9%A9",
             "viewport": "390x844",
-            "screenshot_sha256": "1f650165e53dab4b37dd90c391ba5d7e1468faa10444f91fc9f1d4dc71ca9fcc",
+            "screenshot_sha256": "a2bb85c66e655dd3e2619f2eadf8ad3809e6ccb0aa41273232e2c44f8ba74ce7",
             "screenshot_artifact_name": "모두의-원칩.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -809,59 +809,59 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 13,
+              "ugc_cards": 14,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 0,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 8
+            "feed_interleaved_cafe_cards": 9
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "ysjsh3910",
-              "post_id": "224520290115",
-              "post_url": "https://blog.naver.com/ysjsh3910/224520290115",
-              "owner": null,
+              "blog_id": "esim99_",
+              "post_id": "224521785538",
+              "post_url": "https://blog.naver.com/esim99_/224521785538",
+              "owner": "영은",
               "feed_rank": 4,
-              "title": "LG 선불폰 개통, 이마트24 모두의 유심 원칩 구매부터 비대면 신청까지"
+              "title": "모두의 유심 원칩으로 주말 선불폰 개통하기｜신청 시간과 본인인증 준비물"
             },
             {
               "rank": 2,
-              "blog_id": "son1218_",
-              "post_id": "224521349024",
-              "post_url": "https://blog.naver.com/son1218_/224521349024",
+              "blog_id": "goodmobile3061",
+              "post_id": "224521783531",
+              "post_url": "https://blog.naver.com/goodmobile3061/224521783531",
               "owner": null,
               "feed_rank": 5,
-              "title": "이마트24 유심 개통 방법, KT 바로유심과 LG 모두의 원칩 선불폰 비교"
+              "title": "모두의 유심 원칩은 어느 편의점에서 팔까? 구매처 및 개통 방법까지 총정리"
             },
             {
               "rank": 3,
-              "blog_id": "usimhi-",
-              "post_id": "224520342313",
-              "post_url": "https://blog.naver.com/usimhi-/224520342313",
+              "blog_id": "sunbulgo",
+              "post_id": "224521779058",
+              "post_url": "https://blog.naver.com/sunbulgo/224521779058",
               "owner": null,
               "feed_rank": 6,
-              "title": "일요일 선불폰 개통 방법, 이마트24 모두의 원칩으로 밤 9시 50분까지 비대면 신규가입하기"
+              "title": "GS25에서 LG유플러스 유심을 못 찾았다면? 일요일 이마트24 모두의 원칩 8,800원으로 LG 선불 396 무제...."
             },
             {
               "rank": 4,
-              "blog_id": "chunjepark2",
-              "post_id": "224521190495",
-              "post_url": "https://blog.naver.com/chunjepark2/224521190495",
+              "blog_id": "jjuny5687",
+              "post_id": "224521384969",
+              "post_url": "https://blog.naver.com/jjuny5687/224521384969",
               "owner": null,
               "feed_rank": 7,
-              "title": "부산 선불유심 개통, 이마트24 모두의 원칩으로 LG 5G 선불폰 가입하기"
+              "title": "모두의유심원칩 재사용 가능할까? 쓰던 LG유심으로 선불폰 개통하기 전 확인할 것"
             },
             {
               "rank": 5,
-              "blog_id": "bebephone",
-              "post_id": "224521200181",
-              "post_url": "https://blog.naver.com/bebephone/224521200181",
+              "blog_id": "gloria57789",
+              "post_id": "224521551135",
+              "post_url": "https://blog.naver.com/gloria57789/224521551135",
               "owner": null,
               "feed_rank": 8,
-              "title": "LG MVNO 모두의 원칩 유심 편의점에서 구매 후 엘지 선불폰 개통 신청하는 방법"
+              "title": "선불폰 5G요금제, LG 모두의 유심 원칩 구입 후 개통"
             }
           ]
         }
@@ -873,15 +873,15 @@
         "베트남유심",
         "홍콩 마카오 유심",
         "알뜰폰 유심",
-        "프리티 모두의 원칩",
         "모두의원칩 재사용",
-        "모두의원칩 셀프개통",
-        "모두의 원칩 알뜰폰",
+        "모두의 원칩 셀프개통",
+        "모두의원칩 알뜰폰",
         "모두의원칩 이마트24",
         "모두의 원칩 판매처",
         "모두의원칩 재고",
         "모두의원칩 다이소",
-        "모두의 원칩 가격"
+        "모두의 원칩 가격",
+        "모두의 원칩 요금제"
       ]
     },
     "LG원칩 개통": {
@@ -890,13 +890,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:33:09.406228+09:00",
+          "observed_at": "2026-12-18T19:42:25.044786+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=LG%EC%9B%90%EC%B9%A9+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "eb630508ed904fcc8b14ca1e9c5e728b9900d86663a76c89420830f27324b0ca",
+            "screenshot_sha256": "6ad1a080bc8d2a27c920f39cbe66905137b75e54cbf6ece20e634b881c0bf95a",
             "screenshot_artifact_name": "lg원칩-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -910,55 +910,55 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:09.406228+09:00",
+          "observed_at": "2026-12-18T19:42:25.044786+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=LG%EC%9B%90%EC%B9%A9+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "eb630508ed904fcc8b14ca1e9c5e728b9900d86663a76c89420830f27324b0ca",
+            "screenshot_sha256": "6ad1a080bc8d2a27c920f39cbe66905137b75e54cbf6ece20e634b881c0bf95a",
             "screenshot_artifact_name": "lg원칩-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 4
+            "feed_interleaved_cafe_cards": 2
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "mani8102",
-              "post_id": "224521213629",
-              "post_url": "https://blog.naver.com/mani8102/224521213629",
+              "blog_id": "whals733",
+              "post_id": "224521824094",
+              "post_url": "https://blog.naver.com/whals733/224521824094",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "ysjsh3910",
-              "post_id": "224520290115",
-              "post_url": "https://blog.naver.com/ysjsh3910/224520290115",
-              "owner": null
+              "blog_id": "esim99_",
+              "post_id": "224521785538",
+              "post_url": "https://blog.naver.com/esim99_/224521785538",
+              "owner": "영은"
             },
             {
               "rank": 3,
-              "blog_id": "bebephone",
-              "post_id": "224521200181",
-              "post_url": "https://blog.naver.com/bebephone/224521200181",
+              "blog_id": "rorolove8347",
+              "post_id": "224521761946",
+              "post_url": "https://blog.naver.com/rorolove8347/224521761946",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "ksb10277",
-              "post_id": "224520794527",
-              "post_url": "https://blog.naver.com/ksb10277/224520794527",
+              "blog_id": "sunbulgo",
+              "post_id": "224521779058",
+              "post_url": "https://blog.naver.com/sunbulgo/224521779058",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "phone2070",
-              "post_id": "224520520226",
-              "post_url": "https://blog.naver.com/phone2070/224520520226",
+              "blog_id": "bebephone",
+              "post_id": "224521403154",
+              "post_url": "https://blog.naver.com/bebephone/224521403154",
               "owner": null
             }
           ]
@@ -966,13 +966,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:09.406228+09:00",
+          "observed_at": "2026-12-18T19:42:25.044786+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=LG%EC%9B%90%EC%B9%A9+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "eb630508ed904fcc8b14ca1e9c5e728b9900d86663a76c89420830f27324b0ca",
+            "screenshot_sha256": "6ad1a080bc8d2a27c920f39cbe66905137b75e54cbf6ece20e634b881c0bf95a",
             "screenshot_artifact_name": "lg원칩-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -982,59 +982,59 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 9,
+              "ugc_cards": 7,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 1,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 4
+            "feed_interleaved_cafe_cards": 2
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "mani8102",
-              "post_id": "224521213629",
-              "post_url": "https://blog.naver.com/mani8102/224521213629",
+              "blog_id": "whals733",
+              "post_id": "224521824094",
+              "post_url": "https://blog.naver.com/whals733/224521824094",
               "owner": null,
-              "feed_rank": 4,
-              "title": "모두의 원칩 본인인증, 인증문자가 안 올 때 LG 선불폰 신청하는 방법"
+              "feed_rank": 3,
+              "title": "편의점 유심 구매하고 LG 선불폰 개통까지 얼마나 걸릴까"
             },
             {
               "rank": 2,
-              "blog_id": "ysjsh3910",
-              "post_id": "224520290115",
-              "post_url": "https://blog.naver.com/ysjsh3910/224520290115",
-              "owner": null,
-              "feed_rank": 5,
-              "title": "LG 선불폰 개통, 이마트24 모두의 유심 원칩 구매부터 비대면 신청까지"
+              "blog_id": "esim99_",
+              "post_id": "224521785538",
+              "post_url": "https://blog.naver.com/esim99_/224521785538",
+              "owner": "영은",
+              "feed_rank": 4,
+              "title": "모두의 유심 원칩으로 주말 선불폰 개통하기｜신청 시간과 본인인증 준비물"
             },
             {
               "rank": 3,
-              "blog_id": "bebephone",
-              "post_id": "224521200181",
-              "post_url": "https://blog.naver.com/bebephone/224521200181",
+              "blog_id": "rorolove8347",
+              "post_id": "224521761946",
+              "post_url": "https://blog.naver.com/rorolove8347/224521761946",
               "owner": null,
-              "feed_rank": 6,
-              "title": "LG MVNO 모두의 원칩 유심 편의점에서 구매 후 엘지 선불폰 개통 신청하는 방법"
+              "feed_rank": 5,
+              "title": "KT 핸드폰 미납 정지로 서비스 없음, LG 모두의 원칩으로 선불폰 개통"
             },
             {
               "rank": 4,
-              "blog_id": "ksb10277",
-              "post_id": "224520794527",
-              "post_url": "https://blog.naver.com/ksb10277/224520794527",
+              "blog_id": "sunbulgo",
+              "post_id": "224521779058",
+              "post_url": "https://blog.naver.com/sunbulgo/224521779058",
               "owner": null,
-              "feed_rank": 7,
-              "title": "모두의원칩 파는 곳, 이마트24에서 사서 LG 선불폰으로 개통하기"
+              "feed_rank": 6,
+              "title": "GS25에서 LG유플러스 유심을 못 찾았다면? 일요일 이마트24 모두의 원칩 8,800원으로 LG 선불 396 무제...."
             },
             {
               "rank": 5,
-              "blog_id": "phone2070",
-              "post_id": "224520520226",
-              "post_url": "https://blog.naver.com/phone2070/224520520226",
+              "blog_id": "bebephone",
+              "post_id": "224521403154",
+              "post_url": "https://blog.naver.com/bebephone/224521403154",
               "owner": null,
-              "feed_rank": 9,
-              "title": "이마트24 편의점 선불유심, 모두의 유심 원칩으로 LG 셀프개통하기"
+              "feed_rank": 7,
+              "title": "유플러스 원칩 이마트24 편의점에서 구매했다면? U8680 유심번호 입력부터 셀프개통까지"
             }
           ]
         }
@@ -1054,13 +1054,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:33:21.611399+09:00",
+          "observed_at": "2026-12-18T19:42:37.509486+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%83%9C%EB%B8%94%EB%A6%BF%EC%86%8C%EC%9C%A0%EC%9E%90%ED%9A%8C%EC%9B%90%EB%B2%88%ED%98%B8",
             "viewport": "390x844",
-            "screenshot_sha256": "9720ff6d71157eb277af6b6f5efbce85f76f330107288301f94d919972960d1f",
+            "screenshot_sha256": "b926b7ae54d9c1e24d6ddefb7a95ec007182d242847be29da579a53b183bd24c",
             "screenshot_artifact_name": "태블릿소유자회원번호.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1074,13 +1074,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:21.611399+09:00",
+          "observed_at": "2026-12-18T19:42:37.509486+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%83%9C%EB%B8%94%EB%A6%BF%EC%86%8C%EC%9C%A0%EC%9E%90%ED%9A%8C%EC%9B%90%EB%B2%88%ED%98%B8",
             "viewport": "390x844",
-            "screenshot_sha256": "9720ff6d71157eb277af6b6f5efbce85f76f330107288301f94d919972960d1f",
+            "screenshot_sha256": "b926b7ae54d9c1e24d6ddefb7a95ec007182d242847be29da579a53b183bd24c",
             "screenshot_artifact_name": "태블릿소유자회원번호.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1106,10 +1106,10 @@
             },
             {
               "rank": 3,
-              "blog_id": "kimedit",
-              "post_id": "224515645847",
-              "post_url": "https://blog.naver.com/kimedit/224515645847",
-              "owner": null
+              "blog_id": "esim99",
+              "post_id": "224521843687",
+              "post_url": "https://blog.naver.com/esim99/224521843687",
+              "owner": "영은"
             },
             {
               "rank": 4,
@@ -1120,9 +1120,9 @@
             },
             {
               "rank": 5,
-              "blog_id": "hwa-1218",
-              "post_id": "224516790085",
-              "post_url": "https://blog.naver.com/hwa-1218/224516790085",
+              "blog_id": "chunjepark2",
+              "post_id": "224516754720",
+              "post_url": "https://blog.naver.com/chunjepark2/224516754720",
               "owner": null
             }
           ]
@@ -1130,13 +1130,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:21.611399+09:00",
+          "observed_at": "2026-12-18T19:42:37.509486+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%83%9C%EB%B8%94%EB%A6%BF%EC%86%8C%EC%9C%A0%EC%9E%90%ED%9A%8C%EC%9B%90%EB%B2%88%ED%98%B8",
             "viewport": "390x844",
-            "screenshot_sha256": "9720ff6d71157eb277af6b6f5efbce85f76f330107288301f94d919972960d1f",
+            "screenshot_sha256": "b926b7ae54d9c1e24d6ddefb7a95ec007182d242847be29da579a53b183bd24c",
             "screenshot_artifact_name": "태블릿소유자회원번호.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1175,12 +1175,12 @@
             },
             {
               "rank": 3,
-              "blog_id": "kimedit",
-              "post_id": "224515645847",
-              "post_url": "https://blog.naver.com/kimedit/224515645847",
-              "owner": null,
+              "blog_id": "esim99",
+              "post_id": "224521843687",
+              "post_url": "https://blog.naver.com/esim99/224521843687",
+              "owner": "영은",
               "feed_rank": 6,
-              "title": "태블릿 소유자 회원번호 뜻 / 앤텔레콤 선불폰 가입 2278006 입력?"
+              "title": "KT 바로유심 셀프개통 방법｜앤텔레콤 태블릿소유자회원번호부터 요금 충전까지"
             },
             {
               "rank": 4,
@@ -1193,12 +1193,12 @@
             },
             {
               "rank": 5,
-              "blog_id": "hwa-1218",
-              "post_id": "224516790085",
-              "post_url": "https://blog.naver.com/hwa-1218/224516790085",
+              "blog_id": "chunjepark2",
+              "post_id": "224516754720",
+              "post_url": "https://blog.naver.com/chunjepark2/224516754720",
               "owner": null,
               "feed_rank": 8,
-              "title": "앤텔레콤 선불폰 개통 시 태블릿 소유자 회원번호 2880246 입력 위치"
+              "title": "앤텔레콤 태블릿 소유자 회원번호 2460207 입력 후 K망·L망 개통하는 방법"
             }
           ]
         }
@@ -1217,13 +1217,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:33:33.844676+09:00",
+          "observed_at": "2026-12-18T19:42:49.958872+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%83%9C%EB%B8%94%EB%A6%BF+%EC%86%8C%EC%9C%A0%EC%9E%90+%ED%9A%8C%EC%9B%90%EB%B2%88%ED%98%B8",
             "viewport": "390x844",
-            "screenshot_sha256": "154df75de3541a2183cb40eead0cb76f7a2866a23e2e3f2eb7c937e98ca651ca",
+            "screenshot_sha256": "0e15318952fbae44e66f9fb79349dd35927e2098c5ffb9ef63115eaf3e3e77ee",
             "screenshot_artifact_name": "태블릿-소유자-회원번호.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1237,20 +1237,20 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:33.844676+09:00",
+          "observed_at": "2026-12-18T19:42:49.958872+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%83%9C%EB%B8%94%EB%A6%BF+%EC%86%8C%EC%9C%A0%EC%9E%90+%ED%9A%8C%EC%9B%90%EB%B2%88%ED%98%B8",
             "viewport": "390x844",
-            "screenshot_sha256": "154df75de3541a2183cb40eead0cb76f7a2866a23e2e3f2eb7c937e98ca651ca",
+            "screenshot_sha256": "0e15318952fbae44e66f9fb79349dd35927e2098c5ffb9ef63115eaf3e3e77ee",
             "screenshot_artifact_name": "태블릿-소유자-회원번호.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 7
+            "feed_interleaved_cafe_cards": 6
           },
           "results": [
             {
@@ -1293,13 +1293,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:33.844676+09:00",
+          "observed_at": "2026-12-18T19:42:49.958872+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%83%9C%EB%B8%94%EB%A6%BF+%EC%86%8C%EC%9C%A0%EC%9E%90+%ED%9A%8C%EC%9B%90%EB%B2%88%ED%98%B8",
             "viewport": "390x844",
-            "screenshot_sha256": "154df75de3541a2183cb40eead0cb76f7a2866a23e2e3f2eb7c937e98ca651ca",
+            "screenshot_sha256": "0e15318952fbae44e66f9fb79349dd35927e2098c5ffb9ef63115eaf3e3e77ee",
             "screenshot_artifact_name": "태블릿-소유자-회원번호.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1309,13 +1309,13 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 12,
+              "ugc_cards": 11,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 1,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 7
+            "feed_interleaved_cafe_cards": 6
           },
           "results": [
             {
@@ -1380,13 +1380,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:33:46.195624+09:00",
+          "observed_at": "2026-12-18T19:43:02.439742+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%83%9C%EB%B8%94%EB%A6%BF%EC%86%8C%EC%9C%A0%EC%9E%90%ED%9A%8C%EC%9B%90%EB%B2%88%ED%98%B8+%EC%9E%85%EB%A0%A5",
             "viewport": "390x844",
-            "screenshot_sha256": "347ca94c9e7ecb469c63571131fbd10ea4cf10a590638b7783e02821ae199ae2",
+            "screenshot_sha256": "3ae65285dda6e227aab331f3198b424052e9c5c9d48af677140cbc21115d707e",
             "screenshot_artifact_name": "태블릿소유자회원번호-입력.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1400,13 +1400,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:46.195624+09:00",
+          "observed_at": "2026-12-18T19:43:02.439742+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%83%9C%EB%B8%94%EB%A6%BF%EC%86%8C%EC%9C%A0%EC%9E%90%ED%9A%8C%EC%9B%90%EB%B2%88%ED%98%B8+%EC%9E%85%EB%A0%A5",
             "viewport": "390x844",
-            "screenshot_sha256": "347ca94c9e7ecb469c63571131fbd10ea4cf10a590638b7783e02821ae199ae2",
+            "screenshot_sha256": "3ae65285dda6e227aab331f3198b424052e9c5c9d48af677140cbc21115d707e",
             "screenshot_artifact_name": "태블릿소유자회원번호-입력.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1418,17 +1418,17 @@
           "results": [
             {
               "rank": 1,
+              "blog_id": "esim99",
+              "post_id": "224521843687",
+              "post_url": "https://blog.naver.com/esim99/224521843687",
+              "owner": "영은"
+            },
+            {
+              "rank": 2,
               "blog_id": "soyemobile_33",
               "post_id": "224519942997",
               "post_url": "https://blog.naver.com/soyemobile_33/224519942997",
               "owner": null
-            },
-            {
-              "rank": 2,
-              "blog_id": "esim99",
-              "post_id": "224519985287",
-              "post_url": "https://blog.naver.com/esim99/224519985287",
-              "owner": "영은"
             },
             {
               "rank": 3,
@@ -1439,16 +1439,16 @@
             },
             {
               "rank": 4,
-              "blog_id": "kimedit",
-              "post_id": "224515645847",
-              "post_url": "https://blog.naver.com/kimedit/224515645847",
-              "owner": null
+              "blog_id": "esim99",
+              "post_id": "224519985287",
+              "post_url": "https://blog.naver.com/esim99/224519985287",
+              "owner": "영은"
             },
             {
               "rank": 5,
-              "blog_id": "hwa-1218",
-              "post_id": "224516790085",
-              "post_url": "https://blog.naver.com/hwa-1218/224516790085",
+              "blog_id": "kimedit",
+              "post_id": "224515645847",
+              "post_url": "https://blog.naver.com/kimedit/224515645847",
               "owner": null
             }
           ]
@@ -1456,13 +1456,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:46.195624+09:00",
+          "observed_at": "2026-12-18T19:43:02.439742+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%83%9C%EB%B8%94%EB%A6%BF%EC%86%8C%EC%9C%A0%EC%9E%90%ED%9A%8C%EC%9B%90%EB%B2%88%ED%98%B8+%EC%9E%85%EB%A0%A5",
             "viewport": "390x844",
-            "screenshot_sha256": "347ca94c9e7ecb469c63571131fbd10ea4cf10a590638b7783e02821ae199ae2",
+            "screenshot_sha256": "3ae65285dda6e227aab331f3198b424052e9c5c9d48af677140cbc21115d707e",
             "screenshot_artifact_name": "태블릿소유자회원번호-입력.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1483,21 +1483,21 @@
           "results": [
             {
               "rank": 1,
+              "blog_id": "esim99",
+              "post_id": "224521843687",
+              "post_url": "https://blog.naver.com/esim99/224521843687",
+              "owner": "영은",
+              "feed_rank": 4,
+              "title": "KT 바로유심 셀프개통 방법｜앤텔레콤 태블릿소유자회원번호부터 요금 충전까지"
+            },
+            {
+              "rank": 2,
               "blog_id": "soyemobile_33",
               "post_id": "224519942997",
               "post_url": "https://blog.naver.com/soyemobile_33/224519942997",
               "owner": null,
-              "feed_rank": 4,
-              "title": "앤텔레콤 선불폰 개통 시 태블릿 소유자 회원번호 2879197 입력부터 승인까지"
-            },
-            {
-              "rank": 2,
-              "blog_id": "esim99",
-              "post_id": "224519985287",
-              "post_url": "https://blog.naver.com/esim99/224519985287",
-              "owner": "영은",
               "feed_rank": 5,
-              "title": "편의점 선불폰 셀프개통 준비물과 앤텔레콤 태블릿소유자회원번호 2884741"
+              "title": "앤텔레콤 선불폰 개통 시 태블릿 소유자 회원번호 2879197 입력부터 승인까지"
             },
             {
               "rank": 3,
@@ -1510,21 +1510,21 @@
             },
             {
               "rank": 4,
+              "blog_id": "esim99",
+              "post_id": "224519985287",
+              "post_url": "https://blog.naver.com/esim99/224519985287",
+              "owner": "영은",
+              "feed_rank": 7,
+              "title": "편의점 선불폰 셀프개통 준비물과 앤텔레콤 태블릿소유자회원번호 2884741"
+            },
+            {
+              "rank": 5,
               "blog_id": "kimedit",
               "post_id": "224515645847",
               "post_url": "https://blog.naver.com/kimedit/224515645847",
               "owner": null,
-              "feed_rank": 7,
+              "feed_rank": 9,
               "title": "태블릿 소유자 회원번호 뜻 / 앤텔레콤 선불폰 가입 2278006 입력?"
-            },
-            {
-              "rank": 5,
-              "blog_id": "hwa-1218",
-              "post_id": "224516790085",
-              "post_url": "https://blog.naver.com/hwa-1218/224516790085",
-              "owner": null,
-              "feed_rank": 8,
-              "title": "앤텔레콤 선불폰 개통 시 태블릿 소유자 회원번호 2880246 입력 위치"
             }
           ]
         }
@@ -1537,13 +1537,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:33:58.330259+09:00",
+          "observed_at": "2026-12-18T19:43:14.869127+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%8B%A4%EC%9D%B4%EC%86%8C+%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "b40352a8a59bf1568b4d6fb9ee4a1bf7fe96c82ce86f1a6a15347fe223200210",
+            "screenshot_sha256": "6a03532d5b57e042c579ff6ad53adee8e731f0323135b3e6e82ecbc9f4fc5e8d",
             "screenshot_artifact_name": "다이소-유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1557,55 +1557,55 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:58.330259+09:00",
+          "observed_at": "2026-12-18T19:43:14.869127+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%8B%A4%EC%9D%B4%EC%86%8C+%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "b40352a8a59bf1568b4d6fb9ee4a1bf7fe96c82ce86f1a6a15347fe223200210",
+            "screenshot_sha256": "6a03532d5b57e042c579ff6ad53adee8e731f0323135b3e6e82ecbc9f4fc5e8d",
             "screenshot_artifact_name": "다이소-유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 8
+            "feed_interleaved_cafe_cards": 9
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "flydrift2000",
-              "post_id": "224520830723",
-              "post_url": "https://blog.naver.com/flydrift2000/224520830723",
+              "blog_id": "sukim42",
+              "post_id": "224521855741",
+              "post_url": "https://blog.naver.com/sukim42/224521855741",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "soyemobile_33",
-              "post_id": "224521391972",
-              "post_url": "https://blog.naver.com/soyemobile_33/224521391972",
+              "blog_id": "ta10sa80",
+              "post_id": "224520819761",
+              "post_url": "https://blog.naver.com/ta10sa80/224520819761",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "seogang27",
-              "post_id": "224521289387",
-              "post_url": "https://blog.naver.com/seogang27/224521289387",
+              "blog_id": "successful1510",
+              "post_id": "224521778514",
+              "post_url": "https://blog.naver.com/successful1510/224521778514",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "ckwers",
-              "post_id": "224520895647",
-              "post_url": "https://blog.naver.com/ckwers/224520895647",
+              "blog_id": "usimhi-",
+              "post_id": "224520431969",
+              "post_url": "https://blog.naver.com/usimhi-/224520431969",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "5959man",
-              "post_id": "224520505317",
-              "post_url": "https://blog.naver.com/5959man/224520505317",
+              "blog_id": "it_atrix",
+              "post_id": "224521814874",
+              "post_url": "https://blog.naver.com/it_atrix/224521814874",
               "owner": null
             }
           ]
@@ -1613,13 +1613,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:58.330259+09:00",
+          "observed_at": "2026-12-18T19:43:14.869127+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%8B%A4%EC%9D%B4%EC%86%8C+%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "b40352a8a59bf1568b4d6fb9ee4a1bf7fe96c82ce86f1a6a15347fe223200210",
+            "screenshot_sha256": "6a03532d5b57e042c579ff6ad53adee8e731f0323135b3e6e82ecbc9f4fc5e8d",
             "screenshot_artifact_name": "다이소-유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1629,59 +1629,59 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 13,
+              "ugc_cards": 14,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 0,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 8
+            "feed_interleaved_cafe_cards": 9
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "flydrift2000",
-              "post_id": "224520830723",
-              "post_url": "https://blog.naver.com/flydrift2000/224520830723",
+              "blog_id": "sukim42",
+              "post_id": "224521855741",
+              "post_url": "https://blog.naver.com/sukim42/224521855741",
               "owner": null,
               "feed_rank": 4,
-              "title": "LG선불폰 개통 방법, 모두의원칩과 다이소 LG 유심 차이부터 요금까지"
+              "title": "편의점 선불유심 개통 방법, 다이소 유심까지 순서 정리"
             },
             {
               "rank": 2,
-              "blog_id": "soyemobile_33",
-              "post_id": "224521391972",
-              "post_url": "https://blog.naver.com/soyemobile_33/224521391972",
+              "blog_id": "ta10sa80",
+              "post_id": "224520819761",
+              "post_url": "https://blog.naver.com/ta10sa80/224520819761",
               "owner": null,
               "feed_rank": 5,
-              "title": "다이소 선불유심으로 5G 요금제도 가입할 수 있을까? LG 선불폰 셀프개통 방법"
+              "title": "LG선불유심 값과 파는 곳, 8,800원 원칩과 5,000원 다이소 유심 고르기"
             },
             {
               "rank": 3,
-              "blog_id": "seogang27",
-              "post_id": "224521289387",
-              "post_url": "https://blog.naver.com/seogang27/224521289387",
+              "blog_id": "successful1510",
+              "post_id": "224521778514",
+              "post_url": "https://blog.naver.com/successful1510/224521778514",
               "owner": null,
               "feed_rank": 6,
-              "title": "공폰 개통에 필요한 다이소 선불유심, LG선불폰 데이터 무제한 비대면개통"
+              "title": "다이소 유심으로 선불폰 개통하려면? LG 고고비 구매 후 온라인 신규가입하기"
             },
             {
               "rank": 4,
-              "blog_id": "ckwers",
-              "post_id": "224520895647",
-              "post_url": "https://blog.naver.com/ckwers/224520895647",
+              "blog_id": "usimhi-",
+              "post_id": "224520431969",
+              "post_url": "https://blog.naver.com/usimhi-/224520431969",
               "owner": null,
-              "feed_rank": 8,
-              "title": "다이소 선불유심으로 자급제폰 개통하는 방법: 고고비 유심부터 신청까지"
+              "feed_rank": 7,
+              "title": "핸드폰 공기계 LG 선불폰으로 개통하는 방법, 다이소 유심 5,000원으로 본인 명의 12,100원 선불요금...."
             },
             {
               "rank": 5,
-              "blog_id": "5959man",
-              "post_id": "224520505317",
-              "post_url": "https://blog.naver.com/5959man/224520505317",
+              "blog_id": "it_atrix",
+              "post_id": "224521814874",
+              "post_url": "https://blog.naver.com/it_atrix/224521814874",
               "owner": null,
-              "feed_rank": 9,
-              "title": "핸드폰 요금 미납으로 인증문자 수신 안될 때, 다이소 유심으로 월 12,100원 본인인증용 선불폰 개...."
+              "feed_rank": 8,
+              "title": "다이소 선불유심 개통방법! 미납정지폰, 연체폰 그대로 번호 개통해서 쓰기"
             }
           ]
         }
@@ -1710,13 +1710,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:34:10.599698+09:00",
+          "observed_at": "2026-12-18T19:43:28.214631+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%8B%A4%EC%9D%B4%EC%86%8C+%EC%84%A0%EB%B6%88%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "57c53375fdc8a02e41b18ebe1021c1dc9b91262688ff3ef1975bff15bcaa1bd6",
+            "screenshot_sha256": "773507d9d0846fb4e5c625f62d2ec7a9127a98798a9ab5de781ac67fb67e5f92",
             "screenshot_artifact_name": "다이소-선불유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1730,13 +1730,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:10.599698+09:00",
+          "observed_at": "2026-12-18T19:43:28.214631+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%8B%A4%EC%9D%B4%EC%86%8C+%EC%84%A0%EB%B6%88%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "57c53375fdc8a02e41b18ebe1021c1dc9b91262688ff3ef1975bff15bcaa1bd6",
+            "screenshot_sha256": "773507d9d0846fb4e5c625f62d2ec7a9127a98798a9ab5de781ac67fb67e5f92",
             "screenshot_artifact_name": "다이소-선불유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1748,37 +1748,37 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "flydrift2000",
-              "post_id": "224520830723",
-              "post_url": "https://blog.naver.com/flydrift2000/224520830723",
+              "blog_id": "jazzwawave",
+              "post_id": "224520752258",
+              "post_url": "https://blog.naver.com/jazzwawave/224520752258",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "soyemobile_33",
-              "post_id": "224521391972",
-              "post_url": "https://blog.naver.com/soyemobile_33/224521391972",
+              "blog_id": "successful1510",
+              "post_id": "224521778514",
+              "post_url": "https://blog.naver.com/successful1510/224521778514",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "it_mama",
-              "post_id": "224520188622",
-              "post_url": "https://blog.naver.com/it_mama/224520188622",
+              "blog_id": "sukim42",
+              "post_id": "224521855741",
+              "post_url": "https://blog.naver.com/sukim42/224521855741",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "seogang27",
-              "post_id": "224521289387",
-              "post_url": "https://blog.naver.com/seogang27/224521289387",
+              "blog_id": "bebephone",
+              "post_id": "224521639130",
+              "post_url": "https://blog.naver.com/bebephone/224521639130",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "mayonnaisemo",
-              "post_id": "224520412886",
-              "post_url": "https://blog.naver.com/mayonnaisemo/224520412886",
+              "blog_id": "orimobile",
+              "post_id": "224521751443",
+              "post_url": "https://blog.naver.com/orimobile/224521751443",
               "owner": null
             }
           ]
@@ -1786,13 +1786,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:10.599698+09:00",
+          "observed_at": "2026-12-18T19:43:28.214631+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%8B%A4%EC%9D%B4%EC%86%8C+%EC%84%A0%EB%B6%88%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "57c53375fdc8a02e41b18ebe1021c1dc9b91262688ff3ef1975bff15bcaa1bd6",
+            "screenshot_sha256": "773507d9d0846fb4e5c625f62d2ec7a9127a98798a9ab5de781ac67fb67e5f92",
             "screenshot_artifact_name": "다이소-선불유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1813,48 +1813,48 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "flydrift2000",
-              "post_id": "224520830723",
-              "post_url": "https://blog.naver.com/flydrift2000/224520830723",
+              "blog_id": "jazzwawave",
+              "post_id": "224520752258",
+              "post_url": "https://blog.naver.com/jazzwawave/224520752258",
               "owner": null,
               "feed_rank": 4,
-              "title": "LG선불폰 개통 방법, 모두의원칩과 다이소 LG 유심 차이부터 요금까지"
+              "title": "고고비 유심으로 LG 선불폰 개통하는 방법, 다이소 5,000원 빨강 포장 하나면 돼요"
             },
             {
               "rank": 2,
-              "blog_id": "soyemobile_33",
-              "post_id": "224521391972",
-              "post_url": "https://blog.naver.com/soyemobile_33/224521391972",
+              "blog_id": "successful1510",
+              "post_id": "224521778514",
+              "post_url": "https://blog.naver.com/successful1510/224521778514",
               "owner": null,
               "feed_rank": 5,
-              "title": "다이소 선불유심으로 5G 요금제도 가입할 수 있을까? LG 선불폰 셀프개통 방법"
+              "title": "다이소 유심으로 선불폰 개통하려면? LG 고고비 구매 후 온라인 신규가입하기"
             },
             {
               "rank": 3,
-              "blog_id": "it_mama",
-              "post_id": "224520188622",
-              "post_url": "https://blog.naver.com/it_mama/224520188622",
+              "blog_id": "sukim42",
+              "post_id": "224521855741",
+              "post_url": "https://blog.naver.com/sukim42/224521855741",
               "owner": null,
               "feed_rank": 6,
-              "title": "LG 선불폰 셀프개통 방법 모두의 원칩 다이소 유심 가격 및 앤텔레콤 L망 요금제 비교"
+              "title": "편의점 선불유심 개통 방법, 다이소 유심까지 순서 정리"
             },
             {
               "rank": 4,
-              "blog_id": "seogang27",
-              "post_id": "224521289387",
-              "post_url": "https://blog.naver.com/seogang27/224521289387",
+              "blog_id": "bebephone",
+              "post_id": "224521639130",
+              "post_url": "https://blog.naver.com/bebephone/224521639130",
               "owner": null,
-              "feed_rank": 8,
-              "title": "공폰 개통에 필요한 다이소 선불유심, LG선불폰 데이터 무제한 비대면개통"
+              "feed_rank": 7,
+              "title": "다이소 LG 선불유심 개통 방법, 5,000원 빨간색·보라색 유심 차이점부터 셀프가입까지"
             },
             {
               "rank": 5,
-              "blog_id": "mayonnaisemo",
-              "post_id": "224520412886",
-              "post_url": "https://blog.naver.com/mayonnaisemo/224520412886",
+              "blog_id": "orimobile",
+              "post_id": "224521751443",
+              "post_url": "https://blog.naver.com/orimobile/224521751443",
               "owner": null,
-              "feed_rank": 9,
-              "title": "다이소 선불폰 셀프 개통 방법 | 5,000원 빨간색 유심 구매 후 당일 신청하는 법"
+              "feed_rank": 8,
+              "title": "다이소 하늘색 유심 샀는데 개통이 안 된다면?｜다이소 선불유심 어떤 거 사야 할까, LG U+ 빨간색 ...."
             }
           ]
         }
@@ -1866,8 +1866,8 @@
         "다이소 선불유심 개통시간",
         "다이소 선불유심 코너",
         "다이소 선불유심 재고",
-        "다이소 선불폰",
-        "다이소 선불 유심 가격",
+        "다이소 선불유심 개통하는법",
+        "다이소 선불유심 가격",
         "다이소 선불유심 데이터"
       ]
     },
@@ -1877,13 +1877,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:34:23.242920+09:00",
+          "observed_at": "2026-12-18T19:43:41.288766+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%8B%A4%EC%9D%B4%EC%86%8C+%EC%9C%A0%EC%8B%AC+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "dd22a6a313c935c6bd7441bca11102e3fd48ecb30eda9a8215b1601c838ddd11",
+            "screenshot_sha256": "1332f1c174d6650c8fbb13a3d5b2696d1613bc0e55c3abc81da55796b9d806a7",
             "screenshot_artifact_name": "다이소-유심-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1897,55 +1897,55 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:23.242920+09:00",
+          "observed_at": "2026-12-18T19:43:41.288766+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%8B%A4%EC%9D%B4%EC%86%8C+%EC%9C%A0%EC%8B%AC+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "dd22a6a313c935c6bd7441bca11102e3fd48ecb30eda9a8215b1601c838ddd11",
+            "screenshot_sha256": "1332f1c174d6650c8fbb13a3d5b2696d1613bc0e55c3abc81da55796b9d806a7",
             "screenshot_artifact_name": "다이소-유심-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 8
+            "feed_interleaved_cafe_cards": 7
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "flydrift2000",
-              "post_id": "224520830723",
-              "post_url": "https://blog.naver.com/flydrift2000/224520830723",
+              "blog_id": "successful1510",
+              "post_id": "224521778514",
+              "post_url": "https://blog.naver.com/successful1510/224521778514",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "soyemobile_33",
-              "post_id": "224521391972",
-              "post_url": "https://blog.naver.com/soyemobile_33/224521391972",
+              "blog_id": "bebephone",
+              "post_id": "224521639130",
+              "post_url": "https://blog.naver.com/bebephone/224521639130",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "seogang27",
-              "post_id": "224521289387",
-              "post_url": "https://blog.naver.com/seogang27/224521289387",
+              "blog_id": "sukim42",
+              "post_id": "224521855741",
+              "post_url": "https://blog.naver.com/sukim42/224521855741",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "ckwers",
-              "post_id": "224520895647",
-              "post_url": "https://blog.naver.com/ckwers/224520895647",
+              "blog_id": "krtelecomcenter",
+              "post_id": "224521575136",
+              "post_url": "https://blog.naver.com/krtelecomcenter/224521575136",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "5959man",
-              "post_id": "224520505317",
-              "post_url": "https://blog.naver.com/5959man/224520505317",
+              "blog_id": "jazzwawave",
+              "post_id": "224520752258",
+              "post_url": "https://blog.naver.com/jazzwawave/224520752258",
               "owner": null
             }
           ]
@@ -1953,13 +1953,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:23.242920+09:00",
+          "observed_at": "2026-12-18T19:43:41.288766+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%8B%A4%EC%9D%B4%EC%86%8C+%EC%9C%A0%EC%8B%AC+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "dd22a6a313c935c6bd7441bca11102e3fd48ecb30eda9a8215b1601c838ddd11",
+            "screenshot_sha256": "1332f1c174d6650c8fbb13a3d5b2696d1613bc0e55c3abc81da55796b9d806a7",
             "screenshot_artifact_name": "다이소-유심-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -1969,59 +1969,59 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 13,
+              "ugc_cards": 12,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 1,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 8
+            "feed_interleaved_cafe_cards": 7
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "flydrift2000",
-              "post_id": "224520830723",
-              "post_url": "https://blog.naver.com/flydrift2000/224520830723",
+              "blog_id": "successful1510",
+              "post_id": "224521778514",
+              "post_url": "https://blog.naver.com/successful1510/224521778514",
               "owner": null,
               "feed_rank": 4,
-              "title": "LG선불폰 개통 방법, 모두의원칩과 다이소 LG 유심 차이부터 요금까지"
+              "title": "다이소 유심으로 선불폰 개통하려면? LG 고고비 구매 후 온라인 신규가입하기"
             },
             {
               "rank": 2,
-              "blog_id": "soyemobile_33",
-              "post_id": "224521391972",
-              "post_url": "https://blog.naver.com/soyemobile_33/224521391972",
+              "blog_id": "bebephone",
+              "post_id": "224521639130",
+              "post_url": "https://blog.naver.com/bebephone/224521639130",
               "owner": null,
               "feed_rank": 5,
-              "title": "다이소 선불유심으로 5G 요금제도 가입할 수 있을까? LG 선불폰 셀프개통 방법"
+              "title": "다이소 LG 선불유심 개통 방법, 5,000원 빨간색·보라색 유심 차이점부터 셀프가입까지"
             },
             {
               "rank": 3,
-              "blog_id": "seogang27",
-              "post_id": "224521289387",
-              "post_url": "https://blog.naver.com/seogang27/224521289387",
+              "blog_id": "sukim42",
+              "post_id": "224521855741",
+              "post_url": "https://blog.naver.com/sukim42/224521855741",
               "owner": null,
               "feed_rank": 6,
-              "title": "공폰 개통에 필요한 다이소 선불유심, LG선불폰 데이터 무제한 비대면개통"
+              "title": "편의점 선불유심 개통 방법, 다이소 유심까지 순서 정리"
             },
             {
               "rank": 4,
-              "blog_id": "ckwers",
-              "post_id": "224520895647",
-              "post_url": "https://blog.naver.com/ckwers/224520895647",
+              "blog_id": "krtelecomcenter",
+              "post_id": "224521575136",
+              "post_url": "https://blog.naver.com/krtelecomcenter/224521575136",
               "owner": null,
               "feed_rank": 7,
-              "title": "다이소 선불유심으로 자급제폰 개통하는 방법: 고고비 유심부터 신청까지"
+              "title": "다이소 유심과 편의점 선불유심 차이 비교, 가격·NFC·호환 망 고르는 법"
             },
             {
               "rank": 5,
-              "blog_id": "5959man",
-              "post_id": "224520505317",
-              "post_url": "https://blog.naver.com/5959man/224520505317",
+              "blog_id": "jazzwawave",
+              "post_id": "224520752258",
+              "post_url": "https://blog.naver.com/jazzwawave/224520752258",
               "owner": null,
               "feed_rank": 8,
-              "title": "핸드폰 요금 미납으로 인증문자 수신 안될 때, 다이소 유심으로 월 12,100원 본인인증용 선불폰 개...."
+              "title": "고고비 유심으로 LG 선불폰 개통하는 방법, 다이소 5,000원 빨강 포장 하나면 돼요"
             }
           ]
         }
@@ -2044,13 +2044,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:34:35.853350+09:00",
+          "observed_at": "2026-12-18T19:43:54.210692+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "724f7129abbbdf16bbb91b0f42ef188a4ecfc257771dcb94a4131f8e1c83ce87",
+            "screenshot_sha256": "eac0787159491f1f63d48b3ef6b8a2124458beaaaef4eaa5d408afd2a6808f00",
             "screenshot_artifact_name": "선불폰-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2064,55 +2064,55 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:35.853350+09:00",
+          "observed_at": "2026-12-18T19:43:54.210692+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "724f7129abbbdf16bbb91b0f42ef188a4ecfc257771dcb94a4131f8e1c83ce87",
+            "screenshot_sha256": "eac0787159491f1f63d48b3ef6b8a2124458beaaaef4eaa5d408afd2a6808f00",
             "screenshot_artifact_name": "선불폰-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 8
+            "feed_interleaved_cafe_cards": 7
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "jonggiri123",
-              "post_id": "224519527263",
-              "post_url": "https://blog.naver.com/jonggiri123/224519527263",
+              "blog_id": "phone0939",
+              "post_id": "224521407009",
+              "post_url": "https://blog.naver.com/phone0939/224521407009",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "suburi-selfopen",
-              "post_id": "224521338601",
-              "post_url": "https://blog.naver.com/suburi-selfopen/224521338601",
+              "blog_id": "orimobile",
+              "post_id": "224521773240",
+              "post_url": "https://blog.naver.com/orimobile/224521773240",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "ksh00721d",
-              "post_id": "224520809054",
-              "post_url": "https://blog.naver.com/ksh00721d/224520809054",
+              "blog_id": "ijh1022",
+              "post_id": "224520141798",
+              "post_url": "https://blog.naver.com/ijh1022/224520141798",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "rightnowphone",
-              "post_id": "224519541141",
-              "post_url": "https://blog.naver.com/rightnowphone/224519541141",
+              "blog_id": "suburi-dongne",
+              "post_id": "224521552095",
+              "post_url": "https://blog.naver.com/suburi-dongne/224521552095",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "borony0324",
-              "post_id": "224521205644",
-              "post_url": "https://blog.naver.com/borony0324/224521205644",
+              "blog_id": "phone0414",
+              "post_id": "224521424459",
+              "post_url": "https://blog.naver.com/phone0414/224521424459",
               "owner": null
             }
           ]
@@ -2120,13 +2120,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:35.853350+09:00",
+          "observed_at": "2026-12-18T19:43:54.210692+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "724f7129abbbdf16bbb91b0f42ef188a4ecfc257771dcb94a4131f8e1c83ce87",
+            "screenshot_sha256": "eac0787159491f1f63d48b3ef6b8a2124458beaaaef4eaa5d408afd2a6808f00",
             "screenshot_artifact_name": "선불폰-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2136,59 +2136,59 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 13,
+              "ugc_cards": 12,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 1,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 8
+            "feed_interleaved_cafe_cards": 7
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "jonggiri123",
-              "post_id": "224519527263",
-              "post_url": "https://blog.naver.com/jonggiri123/224519527263",
+              "blog_id": "phone0939",
+              "post_id": "224521407009",
+              "post_url": "https://blog.naver.com/phone0939/224521407009",
               "owner": null,
               "feed_rank": 4,
-              "title": "발신정지 상태에서 카카오 인증서로 선불폰 개통하는 방법과 순서"
+              "title": "선불폰 당일개통 가능한 시간은? 유심 구매부터 사용까지"
             },
             {
               "rank": 2,
-              "blog_id": "suburi-selfopen",
-              "post_id": "224521338601",
-              "post_url": "https://blog.naver.com/suburi-selfopen/224521338601",
+              "blog_id": "orimobile",
+              "post_id": "224521773240",
+              "post_url": "https://blog.naver.com/orimobile/224521773240",
               "owner": null,
               "feed_rank": 5,
-              "title": "광주 북구 중흥동 선불폰, 셀프개통 준비부터 첫 통화까지"
+              "title": "선불폰 개통, 처음에 얼마 있으면 될까?｜선불폰 개통비용·개통 가격 총정리, 유심값+첫 충전 20,90...."
             },
             {
               "rank": 3,
-              "blog_id": "ksh00721d",
-              "post_id": "224520809054",
-              "post_url": "https://blog.naver.com/ksh00721d/224520809054",
+              "blog_id": "ijh1022",
+              "post_id": "224520141798",
+              "post_url": "https://blog.naver.com/ijh1022/224520141798",
               "owner": null,
               "feed_rank": 6,
-              "title": "선불폰 셀프개통 방법, 준비물 세 가지와 화면 순서대로 집에서 신청하기"
+              "title": "인천 계양구 효성동 선불폰, LG 선불폰 개통 원칩 넣고 셀프개통"
             },
             {
               "rank": 4,
-              "blog_id": "rightnowphone",
-              "post_id": "224519541141",
-              "post_url": "https://blog.naver.com/rightnowphone/224519541141",
+              "blog_id": "suburi-dongne",
+              "post_id": "224521552095",
+              "post_url": "https://blog.naver.com/suburi-dongne/224521552095",
               "owner": null,
               "feed_rank": 7,
-              "title": "알뜰폰 선불요금제 LTE만 가능할까? 5G 선불폰 단말기 개통 방법"
+              "title": "대구 북구 침산동 선불폰, 휴대폰 미납 개통 요금 밀려 있어도 선불로"
             },
             {
               "rank": 5,
-              "blog_id": "borony0324",
-              "post_id": "224521205644",
-              "post_url": "https://blog.naver.com/borony0324/224521205644",
+              "blog_id": "phone0414",
+              "post_id": "224521424459",
+              "post_url": "https://blog.naver.com/phone0414/224521424459",
               "owner": null,
               "feed_rank": 8,
-              "title": "임시번호가 한 달만 필요하다면 한 달 선불폰 신청 준비물과 개통 방법"
+              "title": "저녁 8시 이후 선불폰 개통 가능할까? 퇴근 후 편의점 유심으로 셀프개통하는 방법"
             }
           ]
         }
@@ -2217,13 +2217,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:34:48.517861+09:00",
+          "observed_at": "2026-12-18T19:44:07.277744+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+%EC%85%80%ED%94%84%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "6cb1985dc93f7b4c6e63e2aa0e879f884a05a3a5cb27a7f4a4c25d3e7dff2756",
+            "screenshot_sha256": "8c4deee89343f347cbefe52084a501c9820533369b4561c36a467baf835d7b2c",
             "screenshot_artifact_name": "선불폰-셀프개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2237,13 +2237,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:48.517861+09:00",
+          "observed_at": "2026-12-18T19:44:07.277744+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+%EC%85%80%ED%94%84%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "6cb1985dc93f7b4c6e63e2aa0e879f884a05a3a5cb27a7f4a4c25d3e7dff2756",
+            "screenshot_sha256": "8c4deee89343f347cbefe52084a501c9820533369b4561c36a467baf835d7b2c",
             "screenshot_artifact_name": "선불폰-셀프개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2255,37 +2255,37 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "ha10ma80",
-              "post_id": "224520767363",
-              "post_url": "https://blog.naver.com/ha10ma80/224520767363",
+              "blog_id": "matgeta",
+              "post_id": "224521746698",
+              "post_url": "https://blog.naver.com/matgeta/224521746698",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "jazzwawave",
-              "post_id": "224520738374",
-              "post_url": "https://blog.naver.com/jazzwawave/224520738374",
+              "blog_id": "littlepem000",
+              "post_id": "224521779432",
+              "post_url": "https://blog.naver.com/littlepem000/224521779432",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "ksh00721d",
-              "post_id": "224520809054",
-              "post_url": "https://blog.naver.com/ksh00721d/224520809054",
+              "blog_id": "ijh1022",
+              "post_id": "224520141798",
+              "post_url": "https://blog.naver.com/ijh1022/224520141798",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "krtelecomcenter",
-              "post_id": "224521375643",
-              "post_url": "https://blog.naver.com/krtelecomcenter/224521375643",
+              "blog_id": "jonggiri123",
+              "post_id": "224520455632",
+              "post_url": "https://blog.naver.com/jonggiri123/224520455632",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "mayonnaisemo",
-              "post_id": "224520401578",
-              "post_url": "https://blog.naver.com/mayonnaisemo/224520401578",
+              "blog_id": "sunbulgo",
+              "post_id": "224521778581",
+              "post_url": "https://blog.naver.com/sunbulgo/224521778581",
               "owner": null
             }
           ]
@@ -2293,13 +2293,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:48.517861+09:00",
+          "observed_at": "2026-12-18T19:44:07.277744+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+%EC%85%80%ED%94%84%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "6cb1985dc93f7b4c6e63e2aa0e879f884a05a3a5cb27a7f4a4c25d3e7dff2756",
+            "screenshot_sha256": "8c4deee89343f347cbefe52084a501c9820533369b4561c36a467baf835d7b2c",
             "screenshot_artifact_name": "선불폰-셀프개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2320,48 +2320,48 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "ha10ma80",
-              "post_id": "224520767363",
-              "post_url": "https://blog.naver.com/ha10ma80/224520767363",
+              "blog_id": "matgeta",
+              "post_id": "224521746698",
+              "post_url": "https://blog.naver.com/matgeta/224521746698",
               "owner": null,
               "feed_rank": 4,
-              "title": "앤텔레콤 선불폰, 어떤 회사인지부터 셀프개통까지 한 번에"
+              "title": "앤텔레콤 선불폰 번호이동과 신규개통 차이, 미납 여부에 따른 개통 방법"
             },
             {
               "rank": 2,
-              "blog_id": "jazzwawave",
-              "post_id": "224520738374",
-              "post_url": "https://blog.naver.com/jazzwawave/224520738374",
+              "blog_id": "littlepem000",
+              "post_id": "224521779432",
+              "post_url": "https://blog.naver.com/littlepem000/224521779432",
               "owner": null,
               "feed_rank": 5,
-              "title": "LG선불폰 셀프개통 방법, 유심 사서 집에서 휴대폰으로 신청하는 순서"
+              "title": "GS25 바로유심으로 KT선불폰 개통하는 방법, 편의점 구매부터 셀프신청까지"
             },
             {
               "rank": 3,
-              "blog_id": "ksh00721d",
-              "post_id": "224520809054",
-              "post_url": "https://blog.naver.com/ksh00721d/224520809054",
+              "blog_id": "ijh1022",
+              "post_id": "224520141798",
+              "post_url": "https://blog.naver.com/ijh1022/224520141798",
               "owner": null,
               "feed_rank": 6,
-              "title": "선불폰 셀프개통 방법, 준비물 세 가지와 화면 순서대로 집에서 신청하기"
+              "title": "인천 계양구 효성동 선불폰, LG 선불폰 개통 원칩 넣고 셀프개통"
             },
             {
               "rank": 4,
-              "blog_id": "krtelecomcenter",
-              "post_id": "224521375643",
-              "post_url": "https://blog.naver.com/krtelecomcenter/224521375643",
+              "blog_id": "jonggiri123",
+              "post_id": "224520455632",
+              "post_url": "https://blog.naver.com/jonggiri123/224520455632",
               "owner": null,
               "feed_rank": 7,
-              "title": "신용조회 없이 5분 셀프개통, 주말에도 되는 선불폰 5분 개통 방법"
+              "title": "편의점 유심 구매 후 집에서 선불폰 셀프개통하는 순서 처음부터 정리"
             },
             {
               "rank": 5,
-              "blog_id": "mayonnaisemo",
-              "post_id": "224520401578",
-              "post_url": "https://blog.naver.com/mayonnaisemo/224520401578",
+              "blog_id": "sunbulgo",
+              "post_id": "224521778581",
+              "post_url": "https://blog.naver.com/sunbulgo/224521778581",
               "owner": null,
               "feed_rank": 8,
-              "title": "부산 KT, LG 선불폰 개통 방법 | 카카오·토스·PASS 인증서로 대리점 방문 없이 본인 명의 번호 가입...."
+              "title": "강남 선불폰 개통 방법, 역삼·논현·선릉·삼성동 어디서든 GS25 바로유심으로 앤텔레콤 셀프개통...."
             }
           ]
         }
@@ -2390,13 +2390,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:35:00.818911+09:00",
+          "observed_at": "2026-12-18T19:44:19.842847+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+%EB%B9%84%EB%8C%80%EB%A9%B4+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "0a76f2bc9fb53b650a528d3b13467bdcaa58dd5e1cd53aa2be4af6da7fc44d82",
+            "screenshot_sha256": "43ec226b1bc9ee7f7a66fa7997dfaaa2c9a48ecb2a76f54e27075686f0131c76",
             "screenshot_artifact_name": "선불폰-비대면-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2410,55 +2410,55 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:00.818911+09:00",
+          "observed_at": "2026-12-18T19:44:19.842847+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+%EB%B9%84%EB%8C%80%EB%A9%B4+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "0a76f2bc9fb53b650a528d3b13467bdcaa58dd5e1cd53aa2be4af6da7fc44d82",
+            "screenshot_sha256": "43ec226b1bc9ee7f7a66fa7997dfaaa2c9a48ecb2a76f54e27075686f0131c76",
             "screenshot_artifact_name": "선불폰-비대면-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 8
+            "feed_interleaved_cafe_cards": 7
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "seogang27",
-              "post_id": "224521289387",
-              "post_url": "https://blog.naver.com/seogang27/224521289387",
+              "blog_id": "krtelecomcenter",
+              "post_id": "224521576349",
+              "post_url": "https://blog.naver.com/krtelecomcenter/224521576349",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "ysjsh3910",
-              "post_id": "224520290115",
-              "post_url": "https://blog.naver.com/ysjsh3910/224520290115",
+              "blog_id": "mellowmello_",
+              "post_id": "224520322016",
+              "post_url": "https://blog.naver.com/mellowmello_/224520322016",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "bebephone",
-              "post_id": "224521334321",
-              "post_url": "https://blog.naver.com/bebephone/224521334321",
+              "blog_id": "goodmobile3061",
+              "post_id": "224521620163",
+              "post_url": "https://blog.naver.com/goodmobile3061/224521620163",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "mayonnaisemo",
-              "post_id": "224520401578",
-              "post_url": "https://blog.naver.com/mayonnaisemo/224520401578",
+              "blog_id": "krtelecomcenter",
+              "post_id": "224521573417",
+              "post_url": "https://blog.naver.com/krtelecomcenter/224521573417",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "borony0324",
-              "post_id": "224521205644",
-              "post_url": "https://blog.naver.com/borony0324/224521205644",
+              "blog_id": "sinsatelecom",
+              "post_id": "224506557434",
+              "post_url": "https://blog.naver.com/sinsatelecom/224506557434",
               "owner": null
             }
           ]
@@ -2466,13 +2466,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:00.818911+09:00",
+          "observed_at": "2026-12-18T19:44:19.842847+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+%EB%B9%84%EB%8C%80%EB%A9%B4+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "0a76f2bc9fb53b650a528d3b13467bdcaa58dd5e1cd53aa2be4af6da7fc44d82",
+            "screenshot_sha256": "43ec226b1bc9ee7f7a66fa7997dfaaa2c9a48ecb2a76f54e27075686f0131c76",
             "screenshot_artifact_name": "선불폰-비대면-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2482,59 +2482,59 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 13,
+              "ugc_cards": 12,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 1,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 8
+            "feed_interleaved_cafe_cards": 7
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "seogang27",
-              "post_id": "224521289387",
-              "post_url": "https://blog.naver.com/seogang27/224521289387",
+              "blog_id": "krtelecomcenter",
+              "post_id": "224521576349",
+              "post_url": "https://blog.naver.com/krtelecomcenter/224521576349",
               "owner": null,
               "feed_rank": 4,
-              "title": "공폰 개통에 필요한 다이소 선불유심, LG선불폰 데이터 무제한 비대면개통"
+              "title": "LG 선불폰 eSIM 비대면 개통 방법, 발급비·지원 기종·QR 설치까지 정리"
             },
             {
               "rank": 2,
-              "blog_id": "ysjsh3910",
-              "post_id": "224520290115",
-              "post_url": "https://blog.naver.com/ysjsh3910/224520290115",
+              "blog_id": "mellowmello_",
+              "post_id": "224520322016",
+              "post_url": "https://blog.naver.com/mellowmello_/224520322016",
               "owner": null,
               "feed_rank": 5,
-              "title": "LG 선불폰 개통, 이마트24 모두의 유심 원칩 구매부터 비대면 신청까지"
+              "title": "일요일 선불폰 당일개통, 번호이동 대신 신규로 신청한 이유"
             },
             {
               "rank": 3,
-              "blog_id": "bebephone",
-              "post_id": "224521334321",
-              "post_url": "https://blog.naver.com/bebephone/224521334321",
+              "blog_id": "goodmobile3061",
+              "post_id": "224521620163",
+              "post_url": "https://blog.naver.com/goodmobile3061/224521620163",
               "owner": null,
               "feed_rank": 6,
-              "title": "CU, GS25 편의점 유심 중 바로유심 구매 후 KT(케이티) 선불폰 비대면 개통 집에서 5분만에 하는 방법"
+              "title": "토요일 일요일에도 핸드폰 개통이 가능할까? 선불폰 개통 가능시간과 접수 방법 정리"
             },
             {
               "rank": 4,
-              "blog_id": "mayonnaisemo",
-              "post_id": "224520401578",
-              "post_url": "https://blog.naver.com/mayonnaisemo/224520401578",
+              "blog_id": "krtelecomcenter",
+              "post_id": "224521573417",
+              "post_url": "https://blog.naver.com/krtelecomcenter/224521573417",
               "owner": null,
               "feed_rank": 7,
-              "title": "부산 KT, LG 선불폰 개통 방법 | 카카오·토스·PASS 인증서로 대리점 방문 없이 본인 명의 번호 가입...."
+              "title": "선불폰 신용불량자도 개통될까? 통신 연체·미납 시 확인 기준과 신청 방법"
             },
             {
               "rank": 5,
-              "blog_id": "borony0324",
-              "post_id": "224521205644",
-              "post_url": "https://blog.naver.com/borony0324/224521205644",
+              "blog_id": "sinsatelecom",
+              "post_id": "224506557434",
+              "post_url": "https://blog.naver.com/sinsatelecom/224506557434",
               "owner": null,
               "feed_rank": 8,
-              "title": "임시번호가 한 달만 필요하다면 한 달 선불폰 신청 준비물과 개통 방법"
+              "title": "선불폰 비대면 셀프개통 공휴일 설날 연휴에도 가능하나요?"
             }
           ]
         }
@@ -2553,13 +2553,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:35:13.388389+09:00",
+          "observed_at": "2026-12-18T19:44:32.620329+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%9A%94%EA%B8%88%EB%AF%B8%EB%82%A9+%EC%84%A0%EB%B6%88%ED%8F%B0",
             "viewport": "390x844",
-            "screenshot_sha256": "dadab7ad3eecfcb217ba1dac3d33c0a3c0ec21b42357792e45fa9697273a077d",
+            "screenshot_sha256": "9aea6f3d74767d033ca3aab46789dc9913e36e9db6959c298cd5e56f06d2e3bd",
             "screenshot_artifact_name": "요금미납-선불폰.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2573,55 +2573,55 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:13.388389+09:00",
+          "observed_at": "2026-12-18T19:44:32.620329+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%9A%94%EA%B8%88%EB%AF%B8%EB%82%A9+%EC%84%A0%EB%B6%88%ED%8F%B0",
             "viewport": "390x844",
-            "screenshot_sha256": "dadab7ad3eecfcb217ba1dac3d33c0a3c0ec21b42357792e45fa9697273a077d",
+            "screenshot_sha256": "9aea6f3d74767d033ca3aab46789dc9913e36e9db6959c298cd5e56f06d2e3bd",
             "screenshot_artifact_name": "요금미납-선불폰.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 4
+            "feed_interleaved_cafe_cards": 3
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "phone6825",
-              "post_id": "224521366913",
-              "post_url": "https://blog.naver.com/phone6825/224521366913",
+              "blog_id": "suburi-dongne",
+              "post_id": "224521552095",
+              "post_url": "https://blog.naver.com/suburi-dongne/224521552095",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "phone0939",
-              "post_id": "224521197736",
-              "post_url": "https://blog.naver.com/phone0939/224521197736",
+              "blog_id": "rabo2070",
+              "post_id": "224521367841",
+              "post_url": "https://blog.naver.com/rabo2070/224521367841",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "rightnowphone",
-              "post_id": "224519555928",
-              "post_url": "https://blog.naver.com/rightnowphone/224519555928",
+              "blog_id": "kitty35_",
+              "post_id": "224521459771",
+              "post_url": "https://blog.naver.com/kitty35_/224521459771",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "wbyj5035",
-              "post_id": "224520957643",
-              "post_url": "https://blog.naver.com/wbyj5035/224520957643",
+              "blog_id": "yuniina07",
+              "post_id": "224521849308",
+              "post_url": "https://blog.naver.com/yuniina07/224521849308",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "calamango",
-              "post_id": "224521317271",
-              "post_url": "https://blog.naver.com/calamango/224521317271",
+              "blog_id": "rabo2070",
+              "post_id": "224521412823",
+              "post_url": "https://blog.naver.com/rabo2070/224521412823",
               "owner": null
             }
           ]
@@ -2629,13 +2629,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:13.388389+09:00",
+          "observed_at": "2026-12-18T19:44:32.620329+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%9A%94%EA%B8%88%EB%AF%B8%EB%82%A9+%EC%84%A0%EB%B6%88%ED%8F%B0",
             "viewport": "390x844",
-            "screenshot_sha256": "dadab7ad3eecfcb217ba1dac3d33c0a3c0ec21b42357792e45fa9697273a077d",
+            "screenshot_sha256": "9aea6f3d74767d033ca3aab46789dc9913e36e9db6959c298cd5e56f06d2e3bd",
             "screenshot_artifact_name": "요금미납-선불폰.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2645,59 +2645,59 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 9,
+              "ugc_cards": 8,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 1,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 4
+            "feed_interleaved_cafe_cards": 3
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "phone6825",
-              "post_id": "224521366913",
-              "post_url": "https://blog.naver.com/phone6825/224521366913",
+              "blog_id": "suburi-dongne",
+              "post_id": "224521552095",
+              "post_url": "https://blog.naver.com/suburi-dongne/224521552095",
               "owner": null,
               "feed_rank": 4,
-              "title": "SKT KT LG 통신 3사 모두 미납인데 본인명의 핸드폰 개통 가능할까? 선불폰 신규가입 조건"
+              "title": "대구 북구 침산동 선불폰, 휴대폰 미납 개통 요금 밀려 있어도 선불로"
             },
             {
               "rank": 2,
-              "blog_id": "phone0939",
-              "post_id": "224521197736",
-              "post_url": "https://blog.naver.com/phone0939/224521197736",
+              "blog_id": "rabo2070",
+              "post_id": "224521367841",
+              "post_url": "https://blog.naver.com/rabo2070/224521367841",
               "owner": null,
               "feed_rank": 5,
-              "title": "요금 미납 중 선불폰 개통 | 후불가입 거절 후 본인명의 새 번호 만드는 방법"
+              "title": "LG 유플러스 요금 미납으로 발신정지 됐을 때 KT 바로유심으로 선불폰 개통하기"
             },
             {
               "rank": 3,
-              "blog_id": "rightnowphone",
-              "post_id": "224519555928",
-              "post_url": "https://blog.naver.com/rightnowphone/224519555928",
+              "blog_id": "kitty35_",
+              "post_id": "224521459771",
+              "post_url": "https://blog.naver.com/kitty35_/224521459771",
               "owner": null,
               "feed_rank": 6,
-              "title": "개인회생 중 핸드폰 개통, SKT KT LG 통신연체 미납 요금 남아있어도 선불폰 개통 가능할까?"
+              "title": "송파 선불폰 KT 요금 미납 중 이마트24 모두의 원칩으로 주말 신규개통"
             },
             {
               "rank": 4,
-              "blog_id": "wbyj5035",
-              "post_id": "224520957643",
-              "post_url": "https://blog.naver.com/wbyj5035/224520957643",
+              "blog_id": "yuniina07",
+              "post_id": "224521849308",
+              "post_url": "https://blog.naver.com/yuniina07/224521849308",
               "owner": null,
               "feed_rank": 7,
-              "title": "KT 요금 미납으로 직권해지됐다면?｜휴대폰은 그대로 두고 선불폰 신규개통하기"
+              "title": "LG 미납 정지 선불폰 신규개통 방법"
             },
             {
               "rank": 5,
-              "blog_id": "calamango",
-              "post_id": "224521317271",
-              "post_url": "https://blog.naver.com/calamango/224521317271",
+              "blog_id": "rabo2070",
+              "post_id": "224521412823",
+              "post_url": "https://blog.naver.com/rabo2070/224521412823",
               "owner": null,
               "feed_rank": 8,
-              "title": "SKT, KT, LG 핸드폰 직권해지 미납금 해결 못해도 선불폰 신규개통 방법"
+              "title": "SKT·KT·LG 요금 미납으로 이용정지됐다면? 선불폰 새 번호 개통하기"
             }
           ]
         }
@@ -2718,13 +2718,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:35:25.602629+09:00",
+          "observed_at": "2026-12-18T19:44:44.990477+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%AF%B8%EB%82%A9%EC%A0%95%EC%A7%80+%EC%84%A0%EB%B6%88%ED%8F%B0",
             "viewport": "390x844",
-            "screenshot_sha256": "0b4c75d2ae5713025068835e5dfe25442909e018ba8ecb185db1ed6bbc4dd2f7",
+            "screenshot_sha256": "08b9d6a557899d803e40ed826404a22de7693a4e4a64accf66003899f2a64cbf",
             "screenshot_artifact_name": "미납정지-선불폰.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2738,13 +2738,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:25.602629+09:00",
+          "observed_at": "2026-12-18T19:44:44.990477+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%AF%B8%EB%82%A9%EC%A0%95%EC%A7%80+%EC%84%A0%EB%B6%88%ED%8F%B0",
             "viewport": "390x844",
-            "screenshot_sha256": "0b4c75d2ae5713025068835e5dfe25442909e018ba8ecb185db1ed6bbc4dd2f7",
+            "screenshot_sha256": "08b9d6a557899d803e40ed826404a22de7693a4e4a64accf66003899f2a64cbf",
             "screenshot_artifact_name": "미납정지-선불폰.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2756,37 +2756,37 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "ghdgustnr0614",
-              "post_id": "224521245080",
-              "post_url": "https://blog.naver.com/ghdgustnr0614/224521245080",
+              "blog_id": "successchang2",
+              "post_id": "224521696051",
+              "post_url": "https://blog.naver.com/successchang2/224521696051",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "rightnowphone",
-              "post_id": "224519555928",
-              "post_url": "https://blog.naver.com/rightnowphone/224519555928",
+              "blog_id": "ijh1022",
+              "post_id": "224520137283",
+              "post_url": "https://blog.naver.com/ijh1022/224520137283",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "ntelecom3055",
-              "post_id": "224520703909",
-              "post_url": "https://blog.naver.com/ntelecom3055/224520703909",
+              "blog_id": "rorolove8347",
+              "post_id": "224521761946",
+              "post_url": "https://blog.naver.com/rorolove8347/224521761946",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "ning_abby",
-              "post_id": "224520897966",
-              "post_url": "https://blog.naver.com/ning_abby/224520897966",
+              "blog_id": "goodmobile7547",
+              "post_id": "224521538499",
+              "post_url": "https://blog.naver.com/goodmobile7547/224521538499",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "robin8108",
-              "post_id": "224518599499",
-              "post_url": "https://blog.naver.com/robin8108/224518599499",
+              "blog_id": "usimhi-",
+              "post_id": "224521411451",
+              "post_url": "https://blog.naver.com/usimhi-/224521411451",
               "owner": null
             }
           ]
@@ -2794,13 +2794,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:25.602629+09:00",
+          "observed_at": "2026-12-18T19:44:44.990477+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EB%AF%B8%EB%82%A9%EC%A0%95%EC%A7%80+%EC%84%A0%EB%B6%88%ED%8F%B0",
             "viewport": "390x844",
-            "screenshot_sha256": "0b4c75d2ae5713025068835e5dfe25442909e018ba8ecb185db1ed6bbc4dd2f7",
+            "screenshot_sha256": "08b9d6a557899d803e40ed826404a22de7693a4e4a64accf66003899f2a64cbf",
             "screenshot_artifact_name": "미납정지-선불폰.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2821,48 +2821,48 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "ghdgustnr0614",
-              "post_id": "224521245080",
-              "post_url": "https://blog.naver.com/ghdgustnr0614/224521245080",
+              "blog_id": "successchang2",
+              "post_id": "224521696051",
+              "post_url": "https://blog.naver.com/successchang2/224521696051",
               "owner": null,
               "feed_rank": 4,
-              "title": "이마트24 유심 개통 조건, 요금 미납으로 정지된 휴대폰에 선불폰 사용하기"
+              "title": "신길 선불폰 미납 정지폰 개통 시 'KAIT 타사미납' 뜨는 이유와 10초 해결법"
             },
             {
               "rank": 2,
-              "blog_id": "rightnowphone",
-              "post_id": "224519555928",
-              "post_url": "https://blog.naver.com/rightnowphone/224519555928",
+              "blog_id": "ijh1022",
+              "post_id": "224520137283",
+              "post_url": "https://blog.naver.com/ijh1022/224520137283",
               "owner": null,
               "feed_rank": 5,
-              "title": "개인회생 중 핸드폰 개통, SKT KT LG 통신연체 미납 요금 남아있어도 선불폰 개통 가능할까?"
+              "title": "인천 서해구 검암경서동 선불폰, 휴대폰 미납 개통 정지일 때 선불로 새 번호"
             },
             {
               "rank": 3,
-              "blog_id": "ntelecom3055",
-              "post_id": "224520703909",
-              "post_url": "https://blog.naver.com/ntelecom3055/224520703909",
+              "blog_id": "rorolove8347",
+              "post_id": "224521761946",
+              "post_url": "https://blog.naver.com/rorolove8347/224521761946",
               "owner": null,
               "feed_rank": 6,
-              "title": "미납정지 문자 받은 다음 날, 본인 명의로 선불폰 신규가입이 될까?"
+              "title": "KT 핸드폰 미납 정지로 서비스 없음, LG 모두의 원칩으로 선불폰 개통"
             },
             {
               "rank": 4,
-              "blog_id": "ning_abby",
-              "post_id": "224520897966",
-              "post_url": "https://blog.naver.com/ning_abby/224520897966",
+              "blog_id": "goodmobile7547",
+              "post_id": "224521538499",
+              "post_url": "https://blog.naver.com/goodmobile7547/224521538499",
               "owner": null,
               "feed_rank": 7,
-              "title": "휴대폰 요금 미납으로 정지됐다면? 선불폰 대리점 방문 전 통신연체 조회 방법 및 대안"
+              "title": "금요일에 핸드폰이 정지되었을때 해결책은? 선불폰 토요일 일요일 개통 방법 정리"
             },
             {
               "rank": 5,
-              "blog_id": "robin8108",
-              "post_id": "224518599499",
-              "post_url": "https://blog.naver.com/robin8108/224518599499",
+              "blog_id": "usimhi-",
+              "post_id": "224521411451",
+              "post_url": "https://blog.naver.com/usimhi-/224521411451",
               "owner": null,
               "feed_rank": 8,
-              "title": "소액결제 미납 정지 폰 KT망 LG망 선불폰 개통 방법 비교 정리"
+              "title": "폰 요금 미납으로 핸드폰 발신·수신정지 됐다면? KT 바로유심·LG 모두의 원칩으로 본인 명의 선불...."
             }
           ]
         }
@@ -2875,13 +2875,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:35:38.255880+09:00",
+          "observed_at": "2026-12-18T19:44:57.895374+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%9C%B4%EB%8C%80%ED%8F%B0+%EC%A0%95%EC%A7%80+%EC%84%A0%EB%B6%88%ED%8F%B0",
             "viewport": "390x844",
-            "screenshot_sha256": "d47dc03bf5b873a896c696d5f8c7fa389a8cb8b465136b5f6c33d40c74cd1cf9",
+            "screenshot_sha256": "19ad14ef6b7459a7c73a88f4284664e57c271a04d5a72ded90c3480211ab33bb",
             "screenshot_artifact_name": "휴대폰-정지-선불폰.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2895,13 +2895,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:38.255880+09:00",
+          "observed_at": "2026-12-18T19:44:57.895374+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%9C%B4%EB%8C%80%ED%8F%B0+%EC%A0%95%EC%A7%80+%EC%84%A0%EB%B6%88%ED%8F%B0",
             "viewport": "390x844",
-            "screenshot_sha256": "d47dc03bf5b873a896c696d5f8c7fa389a8cb8b465136b5f6c33d40c74cd1cf9",
+            "screenshot_sha256": "19ad14ef6b7459a7c73a88f4284664e57c271a04d5a72ded90c3480211ab33bb",
             "screenshot_artifact_name": "휴대폰-정지-선불폰.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2913,37 +2913,37 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "ghdgustnr0614",
-              "post_id": "224521245080",
-              "post_url": "https://blog.naver.com/ghdgustnr0614/224521245080",
+              "blog_id": "rabo0127",
+              "post_id": "224521411172",
+              "post_url": "https://blog.naver.com/rabo0127/224521411172",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "jjuny5687",
-              "post_id": "224521329661",
-              "post_url": "https://blog.naver.com/jjuny5687/224521329661",
+              "blog_id": "ijh1022",
+              "post_id": "224520137283",
+              "post_url": "https://blog.naver.com/ijh1022/224520137283",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "mellowmello_",
-              "post_id": "224520340501",
-              "post_url": "https://blog.naver.com/mellowmello_/224520340501",
-              "owner": null
+              "blog_id": "esim99",
+              "post_id": "224521932836",
+              "post_url": "https://blog.naver.com/esim99/224521932836",
+              "owner": "영은"
             },
             {
               "rank": 4,
-              "blog_id": "jonggiri123",
-              "post_id": "224519527263",
-              "post_url": "https://blog.naver.com/jonggiri123/224519527263",
+              "blog_id": "rorolove8347",
+              "post_id": "224521761946",
+              "post_url": "https://blog.naver.com/rorolove8347/224521761946",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "ning_abby",
-              "post_id": "224520897966",
-              "post_url": "https://blog.naver.com/ning_abby/224520897966",
+              "blog_id": "robin8108",
+              "post_id": "224518600611",
+              "post_url": "https://blog.naver.com/robin8108/224518600611",
               "owner": null
             }
           ]
@@ -2951,13 +2951,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:38.255880+09:00",
+          "observed_at": "2026-12-18T19:44:57.895374+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%9C%B4%EB%8C%80%ED%8F%B0+%EC%A0%95%EC%A7%80+%EC%84%A0%EB%B6%88%ED%8F%B0",
             "viewport": "390x844",
-            "screenshot_sha256": "d47dc03bf5b873a896c696d5f8c7fa389a8cb8b465136b5f6c33d40c74cd1cf9",
+            "screenshot_sha256": "19ad14ef6b7459a7c73a88f4284664e57c271a04d5a72ded90c3480211ab33bb",
             "screenshot_artifact_name": "휴대폰-정지-선불폰.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -2978,48 +2978,48 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "ghdgustnr0614",
-              "post_id": "224521245080",
-              "post_url": "https://blog.naver.com/ghdgustnr0614/224521245080",
+              "blog_id": "rabo0127",
+              "post_id": "224521411172",
+              "post_url": "https://blog.naver.com/rabo0127/224521411172",
               "owner": null,
               "feed_rank": 4,
-              "title": "이마트24 유심 개통 조건, 요금 미납으로 정지된 휴대폰에 선불폰 사용하기"
+              "title": "월요일 휴대폰 정지예정 문자 받았다면? 정지 전 본인명의 선불폰 개통하는 방법"
             },
             {
               "rank": 2,
-              "blog_id": "jjuny5687",
-              "post_id": "224521329661",
-              "post_url": "https://blog.naver.com/jjuny5687/224521329661",
+              "blog_id": "ijh1022",
+              "post_id": "224520137283",
+              "post_url": "https://blog.naver.com/ijh1022/224520137283",
               "owner": null,
               "feed_rank": 5,
-              "title": "휴대폰 수신정지로 인증문자도 못 받는다면? 본인명의 선불폰 개통 방법"
+              "title": "인천 서해구 검암경서동 선불폰, 휴대폰 미납 개통 정지일 때 선불로 새 번호"
             },
             {
               "rank": 3,
-              "blog_id": "mellowmello_",
-              "post_id": "224520340501",
-              "post_url": "https://blog.naver.com/mellowmello_/224520340501",
-              "owner": null,
+              "blog_id": "esim99",
+              "post_id": "224521932836",
+              "post_url": "https://blog.naver.com/esim99/224521932836",
+              "owner": "영은",
               "feed_rank": 6,
-              "title": "5G 선불폰 요금제 비교 | KT망 LTE459와 LG망 464 중 5G로 개통한 후기"
+              "title": "금요일 휴대폰 요금 미납으로 발신정지 됐다면? 주말 선불폰 개통 방법"
             },
             {
               "rank": 4,
-              "blog_id": "jonggiri123",
-              "post_id": "224519527263",
-              "post_url": "https://blog.naver.com/jonggiri123/224519527263",
+              "blog_id": "rorolove8347",
+              "post_id": "224521761946",
+              "post_url": "https://blog.naver.com/rorolove8347/224521761946",
               "owner": null,
               "feed_rank": 7,
-              "title": "발신정지 상태에서 카카오 인증서로 선불폰 개통하는 방법과 순서"
+              "title": "KT 핸드폰 미납 정지로 서비스 없음, LG 모두의 원칩으로 선불폰 개통"
             },
             {
               "rank": 5,
-              "blog_id": "ning_abby",
-              "post_id": "224520897966",
-              "post_url": "https://blog.naver.com/ning_abby/224520897966",
+              "blog_id": "robin8108",
+              "post_id": "224518600611",
+              "post_url": "https://blog.naver.com/robin8108/224518600611",
               "owner": null,
               "feed_rank": 8,
-              "title": "휴대폰 요금 미납으로 정지됐다면? 선불폰 대리점 방문 전 통신연체 조회 방법 및 대안"
+              "title": "할부금 남은 휴대폰(아이폰, 갤럭시) 미납 정지라면 선불폰으로 개통하는 방법"
             }
           ]
         }
@@ -3032,13 +3032,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:35:50.777923+09:00",
+          "observed_at": "2026-12-18T19:45:10.785784+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%8E%B8%EC%9D%98%EC%A0%90+%EC%84%A0%EB%B6%88%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "03148579c48cad02dc03c440dd55dafea0b9d99da5630b5188a2956e41a0b04d",
+            "screenshot_sha256": "21ed5afa1d3f281dfeede43f4d4ac7abc7dcd646ba2349f5d704b6d3674a1e34",
             "screenshot_artifact_name": "편의점-선불유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3052,55 +3052,55 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:50.777923+09:00",
+          "observed_at": "2026-12-18T19:45:10.785784+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%8E%B8%EC%9D%98%EC%A0%90+%EC%84%A0%EB%B6%88%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "03148579c48cad02dc03c440dd55dafea0b9d99da5630b5188a2956e41a0b04d",
+            "screenshot_sha256": "21ed5afa1d3f281dfeede43f4d4ac7abc7dcd646ba2349f5d704b6d3674a1e34",
             "screenshot_artifact_name": "편의점-선불유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 7
+            "feed_interleaved_cafe_cards": 8
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "chunjepark2",
-              "post_id": "224521336357",
-              "post_url": "https://blog.naver.com/chunjepark2/224521336357",
+              "blog_id": "jazzwawave",
+              "post_id": "224520768112",
+              "post_url": "https://blog.naver.com/jazzwawave/224520768112",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "ntelecom_hj",
-              "post_id": "224520939634",
-              "post_url": "https://blog.naver.com/ntelecom_hj/224520939634",
+              "blog_id": "prepaid_master",
+              "post_id": "224520815926",
+              "post_url": "https://blog.naver.com/prepaid_master/224520815926",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "ta10sa80",
-              "post_id": "224520811241",
-              "post_url": "https://blog.naver.com/ta10sa80/224520811241",
+              "blog_id": "phone6825",
+              "post_id": "224519332015",
+              "post_url": "https://blog.naver.com/phone6825/224519332015",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "qkrwnstns5401664",
-              "post_id": "224520487703",
-              "post_url": "https://blog.naver.com/qkrwnstns5401664/224520487703",
+              "blog_id": "phone2070",
+              "post_id": "224521413118",
+              "post_url": "https://blog.naver.com/phone2070/224521413118",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "anny8205",
-              "post_id": "224520384686",
-              "post_url": "https://blog.naver.com/anny8205/224520384686",
+              "blog_id": "orimobile",
+              "post_id": "224521757265",
+              "post_url": "https://blog.naver.com/orimobile/224521757265",
               "owner": null
             }
           ]
@@ -3108,13 +3108,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:50.777923+09:00",
+          "observed_at": "2026-12-18T19:45:10.785784+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%8E%B8%EC%9D%98%EC%A0%90+%EC%84%A0%EB%B6%88%EC%9C%A0%EC%8B%AC",
             "viewport": "390x844",
-            "screenshot_sha256": "03148579c48cad02dc03c440dd55dafea0b9d99da5630b5188a2956e41a0b04d",
+            "screenshot_sha256": "21ed5afa1d3f281dfeede43f4d4ac7abc7dcd646ba2349f5d704b6d3674a1e34",
             "screenshot_artifact_name": "편의점-선불유심.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3124,59 +3124,59 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 12,
+              "ugc_cards": 13,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 1,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 7
+            "feed_interleaved_cafe_cards": 8
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "chunjepark2",
-              "post_id": "224521336357",
-              "post_url": "https://blog.naver.com/chunjepark2/224521336357",
+              "blog_id": "jazzwawave",
+              "post_id": "224520768112",
+              "post_url": "https://blog.naver.com/jazzwawave/224520768112",
               "owner": null,
-              "feed_rank": 4,
-              "title": "편의점 선불유심 개통 비용, 유심 구매 가격과 첫 요금 충전 방법 알아보기"
+              "feed_rank": 5,
+              "title": "편의점유심칩 고르는 방법, 바로유심과 모두의원칩 포장 구별하고 선불폰 개통까지"
             },
             {
               "rank": 2,
-              "blog_id": "ntelecom_hj",
-              "post_id": "224520939634",
-              "post_url": "https://blog.naver.com/ntelecom_hj/224520939634",
+              "blog_id": "prepaid_master",
+              "post_id": "224520815926",
+              "post_url": "https://blog.naver.com/prepaid_master/224520815926",
               "owner": null,
-              "feed_rank": 5,
-              "title": "편의점 선불폰 개통, 편의점 선불유심 사서 30분 안에 쓰기까지 (시간표로 정리)"
+              "feed_rank": 6,
+              "title": "CU유심 뭐 살지 고민 끝! 앤텔레콤 선불폰, 이거 하나만 달라고 하세요"
             },
             {
               "rank": 3,
-              "blog_id": "ta10sa80",
-              "post_id": "224520811241",
-              "post_url": "https://blog.naver.com/ta10sa80/224520811241",
+              "blog_id": "phone6825",
+              "post_id": "224519332015",
+              "post_url": "https://blog.naver.com/phone6825/224519332015",
               "owner": null,
-              "feed_rank": 6,
-              "title": "편의점 선불폰, 퇴근길에 유심 사서 그날 저녁 개통하는 순서"
+              "feed_rank": 7,
+              "title": "편의점 선불폰 유심 개통 비용은 얼마일까? KT LG 요금제 및 셀프개통 준비물"
             },
             {
               "rank": 4,
-              "blog_id": "qkrwnstns5401664",
-              "post_id": "224520487703",
-              "post_url": "https://blog.naver.com/qkrwnstns5401664/224520487703",
+              "blog_id": "phone2070",
+              "post_id": "224521413118",
+              "post_url": "https://blog.naver.com/phone2070/224521413118",
               "owner": null,
-              "feed_rank": 11,
-              "title": "편의점 선불유심 가격 8,800원, 개통까지 얼마를 준비할까?"
+              "feed_rank": 8,
+              "title": "핸드폰 소액결제 미납으로 정지됐다면? 편의점 선불유심으로 새 번호 당일 개통하는 방법"
             },
             {
               "rank": 5,
-              "blog_id": "anny8205",
-              "post_id": "224520384686",
-              "post_url": "https://blog.naver.com/anny8205/224520384686",
+              "blog_id": "orimobile",
+              "post_id": "224521757265",
+              "post_url": "https://blog.naver.com/orimobile/224521757265",
               "owner": null,
-              "feed_rank": 12,
-              "title": "편의점 선불유심 가격, 첫 30일 예산은 얼마면 개통할까?"
+              "feed_rank": 9,
+              "title": "세븐일레븐에도 LG 유심이 있을까?｜편의점 선불유심 어떤 편의점에서 판매할까, 세븐일레븐·CU·G...."
             }
           ]
         }
@@ -3205,13 +3205,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:36:03.629253+09:00",
+          "observed_at": "2026-12-18T19:45:24.063022+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%8E%B8%EC%9D%98%EC%A0%90+%EC%9C%A0%EC%8B%AC+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "2b1bd02b1614ca4cd4325de5d4f8e7b567218ec028fd9bb7e0852ffc2e1aa55b",
+            "screenshot_sha256": "fab7fc72c6f271de6941456632bd1c5cd614a692f5540afd8e05522b653d6d8f",
             "screenshot_artifact_name": "편의점-유심-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3225,55 +3225,55 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:03.629253+09:00",
+          "observed_at": "2026-12-18T19:45:24.063022+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%8E%B8%EC%9D%98%EC%A0%90+%EC%9C%A0%EC%8B%AC+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "2b1bd02b1614ca4cd4325de5d4f8e7b567218ec028fd9bb7e0852ffc2e1aa55b",
+            "screenshot_sha256": "fab7fc72c6f271de6941456632bd1c5cd614a692f5540afd8e05522b653d6d8f",
             "screenshot_artifact_name": "편의점-유심-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 7
+            "feed_interleaved_cafe_cards": 8
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "ta10sa80",
-              "post_id": "224520811241",
-              "post_url": "https://blog.naver.com/ta10sa80/224520811241",
+              "blog_id": "whals733",
+              "post_id": "224521824094",
+              "post_url": "https://blog.naver.com/whals733/224521824094",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "ntelecom_hj",
-              "post_id": "224520939634",
-              "post_url": "https://blog.naver.com/ntelecom_hj/224520939634",
+              "blog_id": "littlepem000",
+              "post_id": "224521779432",
+              "post_url": "https://blog.naver.com/littlepem000/224521779432",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "kkdkgd1",
-              "post_id": "224521283649",
-              "post_url": "https://blog.naver.com/kkdkgd1/224521283649",
+              "blog_id": "jonggiri123",
+              "post_id": "224520455632",
+              "post_url": "https://blog.naver.com/jonggiri123/224520455632",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "whals4158",
-              "post_id": "224521332201",
-              "post_url": "https://blog.naver.com/whals4158/224521332201",
+              "blog_id": "phone6825",
+              "post_id": "224519332015",
+              "post_url": "https://blog.naver.com/phone6825/224519332015",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "sodamoile",
-              "post_id": "224521380276",
-              "post_url": "https://blog.naver.com/sodamoile/224521380276",
+              "blog_id": "goodmobile3061",
+              "post_id": "224521789897",
+              "post_url": "https://blog.naver.com/goodmobile3061/224521789897",
               "owner": null
             }
           ]
@@ -3281,13 +3281,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:03.629253+09:00",
+          "observed_at": "2026-12-18T19:45:24.063022+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%ED%8E%B8%EC%9D%98%EC%A0%90+%EC%9C%A0%EC%8B%AC+%EA%B0%9C%ED%86%B5",
             "viewport": "390x844",
-            "screenshot_sha256": "2b1bd02b1614ca4cd4325de5d4f8e7b567218ec028fd9bb7e0852ffc2e1aa55b",
+            "screenshot_sha256": "fab7fc72c6f271de6941456632bd1c5cd614a692f5540afd8e05522b653d6d8f",
             "screenshot_artifact_name": "편의점-유심-개통.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3297,59 +3297,59 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 12,
+              "ugc_cards": 13,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 1,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 7
+            "feed_interleaved_cafe_cards": 8
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "ta10sa80",
-              "post_id": "224520811241",
-              "post_url": "https://blog.naver.com/ta10sa80/224520811241",
+              "blog_id": "whals733",
+              "post_id": "224521824094",
+              "post_url": "https://blog.naver.com/whals733/224521824094",
               "owner": null,
               "feed_rank": 4,
-              "title": "편의점 선불폰, 퇴근길에 유심 사서 그날 저녁 개통하는 순서"
+              "title": "편의점 유심 구매하고 LG 선불폰 개통까지 얼마나 걸릴까"
             },
             {
               "rank": 2,
-              "blog_id": "ntelecom_hj",
-              "post_id": "224520939634",
-              "post_url": "https://blog.naver.com/ntelecom_hj/224520939634",
+              "blog_id": "littlepem000",
+              "post_id": "224521779432",
+              "post_url": "https://blog.naver.com/littlepem000/224521779432",
               "owner": null,
               "feed_rank": 5,
-              "title": "편의점 선불폰 개통, 편의점 선불유심 사서 30분 안에 쓰기까지 (시간표로 정리)"
+              "title": "GS25 바로유심으로 KT선불폰 개통하는 방법, 편의점 구매부터 셀프신청까지"
             },
             {
               "rank": 3,
-              "blog_id": "kkdkgd1",
-              "post_id": "224521283649",
-              "post_url": "https://blog.naver.com/kkdkgd1/224521283649",
+              "blog_id": "jonggiri123",
+              "post_id": "224520455632",
+              "post_url": "https://blog.naver.com/jonggiri123/224520455632",
               "owner": null,
               "feed_rank": 6,
-              "title": "편의점 유심 개통 처음이라면? KT 바로유심 사서 셀프개통까지 따라하기"
+              "title": "편의점 유심 구매 후 집에서 선불폰 셀프개통하는 순서 처음부터 정리"
             },
             {
               "rank": 4,
-              "blog_id": "whals4158",
-              "post_id": "224521332201",
-              "post_url": "https://blog.naver.com/whals4158/224521332201",
+              "blog_id": "phone6825",
+              "post_id": "224519332015",
+              "post_url": "https://blog.naver.com/phone6825/224519332015",
               "owner": null,
               "feed_rank": 7,
-              "title": "편의점 유심만 준비하면 KT LG 선불폰 당일 개통 가능할까"
+              "title": "편의점 선불폰 유심 개통 비용은 얼마일까? KT LG 요금제 및 셀프개통 준비물"
             },
             {
               "rank": 5,
-              "blog_id": "sodamoile",
-              "post_id": "224521380276",
-              "post_url": "https://blog.naver.com/sodamoile/224521380276",
+              "blog_id": "goodmobile3061",
+              "post_id": "224521789897",
+              "post_url": "https://blog.naver.com/goodmobile3061/224521789897",
               "owner": null,
               "feed_rank": 8,
-              "title": "편의점 유심으로 LG KT 선불폰 온라인 개통하는 절차"
+              "title": "CU, GS25, 이마트24, 세븐일레븐 편의점 바로유심 구매하고 선불폰 개통하는 방법 한방에 정리"
             }
           ]
         }
@@ -3378,13 +3378,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:36:16.057951+09:00",
+          "observed_at": "2026-12-18T19:45:37.044236+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%EC%9C%A0%EC%8B%AC+%EA%B5%AC%EB%A7%A4",
             "viewport": "390x844",
-            "screenshot_sha256": "41d1d6644d490b5a8203284ea5aa319859ebce949627f4515d28f43cea6792a8",
+            "screenshot_sha256": "df62d8643ae9992861f79e03c67434ab90b3d6223b51d8672b9129df0d240b5b",
             "screenshot_artifact_name": "선불유심-구매.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3398,13 +3398,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:16.057951+09:00",
+          "observed_at": "2026-12-18T19:45:37.044236+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%EC%9C%A0%EC%8B%AC+%EA%B5%AC%EB%A7%A4",
             "viewport": "390x844",
-            "screenshot_sha256": "41d1d6644d490b5a8203284ea5aa319859ebce949627f4515d28f43cea6792a8",
+            "screenshot_sha256": "df62d8643ae9992861f79e03c67434ab90b3d6223b51d8672b9129df0d240b5b",
             "screenshot_artifact_name": "선불유심-구매.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3416,37 +3416,37 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "kiki0102-63",
-              "post_id": "224521204755",
-              "post_url": "https://blog.naver.com/kiki0102-63/224521204755",
+              "blog_id": "speed8347",
+              "post_id": "224521876801",
+              "post_url": "https://blog.naver.com/speed8347/224521876801",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "chunjepark2",
-              "post_id": "224521336357",
-              "post_url": "https://blog.naver.com/chunjepark2/224521336357",
+              "blog_id": "prepaid_master",
+              "post_id": "224520815926",
+              "post_url": "https://blog.naver.com/prepaid_master/224520815926",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "yunwon2000",
-              "post_id": "224521294884",
-              "post_url": "https://blog.naver.com/yunwon2000/224521294884",
+              "blog_id": "phone6825",
+              "post_id": "224519332015",
+              "post_url": "https://blog.naver.com/phone6825/224519332015",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "mayonnaisemo",
-              "post_id": "224520412886",
-              "post_url": "https://blog.naver.com/mayonnaisemo/224520412886",
+              "blog_id": "soyemobile_33",
+              "post_id": "224521805242",
+              "post_url": "https://blog.naver.com/soyemobile_33/224521805242",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "lin2621",
-              "post_id": "224520107383",
-              "post_url": "https://blog.naver.com/lin2621/224520107383",
+              "blog_id": "8do79",
+              "post_id": "224521697047",
+              "post_url": "https://blog.naver.com/8do79/224521697047",
               "owner": null
             }
           ]
@@ -3454,13 +3454,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:16.057951+09:00",
+          "observed_at": "2026-12-18T19:45:37.044236+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%EC%9C%A0%EC%8B%AC+%EA%B5%AC%EB%A7%A4",
             "viewport": "390x844",
-            "screenshot_sha256": "41d1d6644d490b5a8203284ea5aa319859ebce949627f4515d28f43cea6792a8",
+            "screenshot_sha256": "df62d8643ae9992861f79e03c67434ab90b3d6223b51d8672b9129df0d240b5b",
             "screenshot_artifact_name": "선불유심-구매.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3481,48 +3481,48 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "kiki0102-63",
-              "post_id": "224521204755",
-              "post_url": "https://blog.naver.com/kiki0102-63/224521204755",
+              "blog_id": "speed8347",
+              "post_id": "224521876801",
+              "post_url": "https://blog.naver.com/speed8347/224521876801",
               "owner": null,
               "feed_rank": 4,
-              "title": "선불폰사용방법｜유심 구매부터 온라인 신청까지 당일 완료하는 과정"
+              "title": "부산 연산동 양정 선불폰 저녁에 급하게 번호가 필요할 때 편의점 유심 셀프개통 방법"
             },
             {
               "rank": 2,
-              "blog_id": "chunjepark2",
-              "post_id": "224521336357",
-              "post_url": "https://blog.naver.com/chunjepark2/224521336357",
+              "blog_id": "prepaid_master",
+              "post_id": "224520815926",
+              "post_url": "https://blog.naver.com/prepaid_master/224520815926",
               "owner": null,
               "feed_rank": 5,
-              "title": "편의점 선불유심 개통 비용, 유심 구매 가격과 첫 요금 충전 방법 알아보기"
+              "title": "CU유심 뭐 살지 고민 끝! 앤텔레콤 선불폰, 이거 하나만 달라고 하세요"
             },
             {
               "rank": 3,
-              "blog_id": "yunwon2000",
-              "post_id": "224521294884",
-              "post_url": "https://blog.naver.com/yunwon2000/224521294884",
+              "blog_id": "phone6825",
+              "post_id": "224519332015",
+              "post_url": "https://blog.naver.com/phone6825/224519332015",
               "owner": null,
               "feed_rank": 6,
-              "title": "GS25 편의점 KT 바로유심 구매 후 선불폰 개통 방법"
+              "title": "편의점 선불폰 유심 개통 비용은 얼마일까? KT LG 요금제 및 셀프개통 준비물"
             },
             {
               "rank": 4,
-              "blog_id": "mayonnaisemo",
-              "post_id": "224520412886",
-              "post_url": "https://blog.naver.com/mayonnaisemo/224520412886",
+              "blog_id": "soyemobile_33",
+              "post_id": "224521805242",
+              "post_url": "https://blog.naver.com/soyemobile_33/224521805242",
               "owner": null,
               "feed_rank": 7,
-              "title": "다이소 선불폰 셀프 개통 방법 | 5,000원 빨간색 유심 구매 후 당일 신청하는 법"
+              "title": "편의점에서 구매하는 KT 바로유심 가격과 앤텔레콤 선불폰 요금제 개통 방법"
             },
             {
               "rank": 5,
-              "blog_id": "lin2621",
-              "post_id": "224520107383",
-              "post_url": "https://blog.naver.com/lin2621/224520107383",
+              "blog_id": "8do79",
+              "post_id": "224521697047",
+              "post_url": "https://blog.naver.com/8do79/224521697047",
               "owner": null,
-              "feed_rank": 9,
-              "title": "선불폰 개통 절차 상세 가이드, 유심 구매부터 첫 충전까지"
+              "feed_rank": 8,
+              "title": "토요일 선불폰 개통 시간과 편의점 유심 구매 후 신청 방법!"
             }
           ]
         }
@@ -3551,13 +3551,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:36:29.538866+09:00",
+          "observed_at": "2026-12-18T19:45:50.790616+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%95%A4%ED%85%94%EB%A0%88%EC%BD%A4+396",
             "viewport": "390x844",
-            "screenshot_sha256": "36b3fba2156c7b38464e5cf277bff392c383af99630c2b485fa1adac4d79bfa3",
+            "screenshot_sha256": "903e3423037f3d4a96016ab824008371984d51905a59ead4c551cb89766fbea3",
             "screenshot_artifact_name": "앤텔레콤-396.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3571,13 +3571,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:29.538866+09:00",
+          "observed_at": "2026-12-18T19:45:50.790616+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%95%A4%ED%85%94%EB%A0%88%EC%BD%A4+396",
             "viewport": "390x844",
-            "screenshot_sha256": "36b3fba2156c7b38464e5cf277bff392c383af99630c2b485fa1adac4d79bfa3",
+            "screenshot_sha256": "903e3423037f3d4a96016ab824008371984d51905a59ead4c551cb89766fbea3",
             "screenshot_artifact_name": "앤텔레콤-396.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3589,23 +3589,23 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "nn6630",
-              "post_id": "224519832989",
-              "post_url": "https://blog.naver.com/nn6630/224519832989",
-              "owner": null
+              "blog_id": "esim99",
+              "post_id": "224521877827",
+              "post_url": "https://blog.naver.com/esim99/224521877827",
+              "owner": "영은"
             },
             {
               "rank": 2,
-              "blog_id": "it_mama",
-              "post_id": "224520181790",
-              "post_url": "https://blog.naver.com/it_mama/224520181790",
+              "blog_id": "dy4545969",
+              "post_id": "224518863806",
+              "post_url": "https://blog.naver.com/dy4545969/224518863806",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "ohmobile",
-              "post_id": "224521144027",
-              "post_url": "https://blog.naver.com/ohmobile/224521144027",
+              "blog_id": "chunjepark2",
+              "post_id": "224521596938",
+              "post_url": "https://blog.naver.com/chunjepark2/224521596938",
               "owner": null
             }
           ]
@@ -3613,13 +3613,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:29.538866+09:00",
+          "observed_at": "2026-12-18T19:45:50.790616+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%95%A4%ED%85%94%EB%A0%88%EC%BD%A4+396",
             "viewport": "390x844",
-            "screenshot_sha256": "36b3fba2156c7b38464e5cf277bff392c383af99630c2b485fa1adac4d79bfa3",
+            "screenshot_sha256": "903e3423037f3d4a96016ab824008371984d51905a59ead4c551cb89766fbea3",
             "screenshot_artifact_name": "앤텔레콤-396.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3640,30 +3640,30 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "nn6630",
-              "post_id": "224519832989",
-              "post_url": "https://blog.naver.com/nn6630/224519832989",
-              "owner": null,
+              "blog_id": "esim99",
+              "post_id": "224521877827",
+              "post_url": "https://blog.naver.com/esim99/224521877827",
+              "owner": "영은",
               "feed_rank": 4,
-              "title": "앤텔레콤 요금제 추천, KT·LG 선불폰 무제한 요금제 특징과 선택 기준"
+              "title": "앤텔레콤 LTE 396 요금제, 1년 약정하고 월 29,900원으로 이용하는 방법"
             },
             {
               "rank": 2,
-              "blog_id": "it_mama",
-              "post_id": "224520181790",
-              "post_url": "https://blog.naver.com/it_mama/224520181790",
+              "blog_id": "dy4545969",
+              "post_id": "224518863806",
+              "post_url": "https://blog.naver.com/dy4545969/224518863806",
               "owner": null,
               "feed_rank": 5,
-              "title": "KT선불폰 앤텔레콤 396 요금제 가격 및 첫 충전 비용 편의점 바로유심 셀프개통 방법"
+              "title": "앤텔레콤 요금제 LTE396·459·770 중 사용량에 맞는 요금제 추천"
             },
             {
               "rank": 3,
-              "blog_id": "ohmobile",
-              "post_id": "224521144027",
-              "post_url": "https://blog.naver.com/ohmobile/224521144027",
+              "blog_id": "chunjepark2",
+              "post_id": "224521596938",
+              "post_url": "https://blog.naver.com/chunjepark2/224521596938",
               "owner": null,
               "feed_rank": 6,
-              "title": "NFC 지원 KT 바로유심 선불폰 개통 앤텔레콤 396 무제한 요금제 온라인 신청 방법"
+              "title": "앤텔레콤 선불요금제 월 3만원대, 300 라이트와 LTE 396 제공량 비교 후 개통"
             }
           ]
         }
@@ -3682,13 +3682,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:36:41.335613+09:00",
+          "observed_at": "2026-12-18T19:46:02.878538+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=KT+396+%EC%9A%94%EA%B8%88%EC%A0%9C",
             "viewport": "390x844",
-            "screenshot_sha256": "d96a4626b08d1aaf9695b5bf92719347b4db0cdd70fb92dfc9f55c865ecec21e",
+            "screenshot_sha256": "8c4d7ce1646c12ea1c50edcc40bfad85549ce400c61ae01aa2416f37a223ce2e",
             "screenshot_artifact_name": "kt-396-요금제.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3702,55 +3702,55 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:41.335613+09:00",
+          "observed_at": "2026-12-18T19:46:02.878538+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=KT+396+%EC%9A%94%EA%B8%88%EC%A0%9C",
             "viewport": "390x844",
-            "screenshot_sha256": "d96a4626b08d1aaf9695b5bf92719347b4db0cdd70fb92dfc9f55c865ecec21e",
+            "screenshot_sha256": "8c4d7ce1646c12ea1c50edcc40bfad85549ce400c61ae01aa2416f37a223ce2e",
             "screenshot_artifact_name": "kt-396-요금제.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
             "verification_method": "rendered_article_visual_order",
             "observed_distinct_posts": 5,
             "feed_layout": "per_post_cards",
-            "feed_interleaved_cafe_cards": 4
+            "feed_interleaved_cafe_cards": 5
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "it_mama",
-              "post_id": "224520181790",
-              "post_url": "https://blog.naver.com/it_mama/224520181790",
+              "blog_id": "dy4545969",
+              "post_id": "224518863806",
+              "post_url": "https://blog.naver.com/dy4545969/224518863806",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "nn6630",
-              "post_id": "224519832989",
-              "post_url": "https://blog.naver.com/nn6630/224519832989",
+              "blog_id": "ysjsh3910",
+              "post_id": "224520300893",
+              "post_url": "https://blog.naver.com/ysjsh3910/224520300893",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "mani8102",
-              "post_id": "224521338995",
-              "post_url": "https://blog.naver.com/mani8102/224521338995",
+              "blog_id": "jjuny5687",
+              "post_id": "224521928648",
+              "post_url": "https://blog.naver.com/jjuny5687/224521928648",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "ohmobile",
-              "post_id": "224521144027",
-              "post_url": "https://blog.naver.com/ohmobile/224521144027",
+              "blog_id": "chunjepark2",
+              "post_id": "224521596938",
+              "post_url": "https://blog.naver.com/chunjepark2/224521596938",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "seungilmom2",
-              "post_id": "224520183686",
-              "post_url": "https://blog.naver.com/seungilmom2/224520183686",
+              "blog_id": "nn6630",
+              "post_id": "224519832989",
+              "post_url": "https://blog.naver.com/nn6630/224519832989",
               "owner": null
             }
           ]
@@ -3758,13 +3758,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:41.335613+09:00",
+          "observed_at": "2026-12-18T19:46:02.878538+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=KT+396+%EC%9A%94%EA%B8%88%EC%A0%9C",
             "viewport": "390x844",
-            "screenshot_sha256": "d96a4626b08d1aaf9695b5bf92719347b4db0cdd70fb92dfc9f55c865ecec21e",
+            "screenshot_sha256": "8c4d7ce1646c12ea1c50edcc40bfad85549ce400c61ae01aa2416f37a223ce2e",
             "screenshot_artifact_name": "kt-396-요금제.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3774,59 +3774,59 @@
               "non_overlapping": true,
               "no_excluded_cards": true,
               "post_unique": true,
-              "ugc_cards": 9,
+              "ugc_cards": 10,
               "blog_cards": 5,
               "excluded_ai_or_ad_cards": 1,
               "duplicate_cards_dropped": 0
             },
             "metric_note": "blog_rank=rank, feed_rank=카페 포함 UGC 카드 순번",
-            "feed_interleaved_cafe_cards": 4
+            "feed_interleaved_cafe_cards": 5
           },
           "results": [
             {
               "rank": 1,
-              "blog_id": "it_mama",
-              "post_id": "224520181790",
-              "post_url": "https://blog.naver.com/it_mama/224520181790",
+              "blog_id": "dy4545969",
+              "post_id": "224518863806",
+              "post_url": "https://blog.naver.com/dy4545969/224518863806",
               "owner": null,
-              "feed_rank": 3,
-              "title": "KT선불폰 앤텔레콤 396 요금제 가격 및 첫 충전 비용 편의점 바로유심 셀프개통 방법"
+              "feed_rank": 4,
+              "title": "앤텔레콤 요금제 LTE396·459·770 중 사용량에 맞는 요금제 추천"
             },
             {
               "rank": 2,
+              "blog_id": "ysjsh3910",
+              "post_id": "224520300893",
+              "post_url": "https://blog.naver.com/ysjsh3910/224520300893",
+              "owner": null,
+              "feed_rank": 5,
+              "title": "앤텔레콤 요금제 추천, KT·LG 선불폰 무제한 요금제 비교"
+            },
+            {
+              "rank": 3,
+              "blog_id": "jjuny5687",
+              "post_id": "224521928648",
+              "post_url": "https://blog.naver.com/jjuny5687/224521928648",
+              "owner": null,
+              "feed_rank": 6,
+              "title": "선불폰 요금제 3Mbps 속도면 충분할까? 유튜브와 카카오톡 사용 기준으로 비교"
+            },
+            {
+              "rank": 4,
+              "blog_id": "chunjepark2",
+              "post_id": "224521596938",
+              "post_url": "https://blog.naver.com/chunjepark2/224521596938",
+              "owner": null,
+              "feed_rank": 7,
+              "title": "앤텔레콤 선불요금제 월 3만원대, 300 라이트와 LTE 396 제공량 비교 후 개통"
+            },
+            {
+              "rank": 5,
               "blog_id": "nn6630",
               "post_id": "224519832989",
               "post_url": "https://blog.naver.com/nn6630/224519832989",
               "owner": null,
-              "feed_rank": 4,
+              "feed_rank": 8,
               "title": "앤텔레콤 요금제 추천, KT·LG 선불폰 무제한 요금제 특징과 선택 기준"
-            },
-            {
-              "rank": 3,
-              "blog_id": "mani8102",
-              "post_id": "224521338995",
-              "post_url": "https://blog.naver.com/mani8102/224521338995",
-              "owner": null,
-              "feed_rank": 5,
-              "title": "KT 선불폰 개통 비용, 바로유심 포함 396과 459는 얼마 차이 날까요?"
-            },
-            {
-              "rank": 4,
-              "blog_id": "ohmobile",
-              "post_id": "224521144027",
-              "post_url": "https://blog.naver.com/ohmobile/224521144027",
-              "owner": null,
-              "feed_rank": 6,
-              "title": "NFC 지원 KT 바로유심 선불폰 개통 앤텔레콤 396 무제한 요금제 온라인 신청 방법"
-            },
-            {
-              "rank": 5,
-              "blog_id": "seungilmom2",
-              "post_id": "224520183686",
-              "post_url": "https://blog.naver.com/seungilmom2/224520183686",
-              "owner": null,
-              "feed_rank": 7,
-              "title": "선불폰 통신사 앤텔레콤 KT·LG 무제한 요금제 비교부터 셀프개통까지"
             }
           ]
         }
@@ -3839,13 +3839,13 @@
         "INTEGRATED_BLOG_SECTION_TOP10": {
           "surface": "INTEGRATED_BLOG_SECTION_TOP10",
           "status": "UNKNOWN",
-          "observed_at": "2026-12-18T11:36:53.380409+09:00",
+          "observed_at": "2026-12-18T19:46:15.230508+09:00",
           "reason": "블로그 글이 게시글별 카드로 카페 글과 섞여 노출되며 별도 블로그 영역 제목·경계가 없음",
           "reason_code": "SECTION_NOT_PRESENT",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+396+%EC%9A%94%EA%B8%88%EC%A0%9C",
             "viewport": "390x844",
-            "screenshot_sha256": "3e65bf22114e1ee5db6f426258b1a49acca5c4ca6f3b2e5fea20d9dcd56f6bf3",
+            "screenshot_sha256": "1a7d6b80cae765c7195be53d4b948968d339ca54c62591d02120c04e49b4eee3",
             "screenshot_artifact_name": "선불폰-396-요금제.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3859,13 +3859,13 @@
         "INTEGRATED_BLOG_ARTICLES_TOP10": {
           "surface": "INTEGRATED_BLOG_ARTICLES_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:53.380409+09:00",
+          "observed_at": "2026-12-18T19:46:15.230508+09:00",
           "reason": "모바일 통합검색에서 블로그 게시글 후보를 10개 미만으로 관측",
           "reason_code": "ARTICLE_ORDER_ONLY",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+396+%EC%9A%94%EA%B8%88%EC%A0%9C",
             "viewport": "390x844",
-            "screenshot_sha256": "3e65bf22114e1ee5db6f426258b1a49acca5c4ca6f3b2e5fea20d9dcd56f6bf3",
+            "screenshot_sha256": "1a7d6b80cae765c7195be53d4b948968d339ca54c62591d02120c04e49b4eee3",
             "screenshot_artifact_name": "선불폰-396-요금제.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3877,37 +3877,37 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "nn6630",
-              "post_id": "224519832989",
-              "post_url": "https://blog.naver.com/nn6630/224519832989",
+              "blog_id": "breed1344",
+              "post_id": "224518927308",
+              "post_url": "https://blog.naver.com/breed1344/224518927308",
               "owner": null
             },
             {
               "rank": 2,
-              "blog_id": "ohmobile",
-              "post_id": "224521144027",
-              "post_url": "https://blog.naver.com/ohmobile/224521144027",
+              "blog_id": "kim116477",
+              "post_id": "224521849972",
+              "post_url": "https://blog.naver.com/kim116477/224521849972",
               "owner": null
             },
             {
               "rank": 3,
-              "blog_id": "wavata",
-              "post_id": "224517063688",
-              "post_url": "https://blog.naver.com/wavata/224517063688",
+              "blog_id": "haneul8500",
+              "post_id": "224521743588",
+              "post_url": "https://blog.naver.com/haneul8500/224521743588",
               "owner": null
             },
             {
               "rank": 4,
-              "blog_id": "it_mama",
-              "post_id": "224520181790",
-              "post_url": "https://blog.naver.com/it_mama/224520181790",
+              "blog_id": "ysjsh3910",
+              "post_id": "224520300893",
+              "post_url": "https://blog.naver.com/ysjsh3910/224520300893",
               "owner": null
             },
             {
               "rank": 5,
-              "blog_id": "cjbpx0",
-              "post_id": "224521126297",
-              "post_url": "https://blog.naver.com/cjbpx0/224521126297",
+              "blog_id": "ntelecom_hj",
+              "post_id": "224520951568",
+              "post_url": "https://blog.naver.com/ntelecom_hj/224520951568",
               "owner": null
             }
           ]
@@ -3915,13 +3915,13 @@
         "INTEGRATED_FEED_BLOG_CARDS_TOP10": {
           "surface": "INTEGRATED_FEED_BLOG_CARDS_TOP10",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:53.380409+09:00",
+          "observed_at": "2026-12-18T19:46:15.230508+09:00",
           "reason": "피드에서 블로그 카드를 10개 미만으로 관측",
           "reason_code": "FEED_BLOG_CARDS_LT_10",
           "evidence": {
             "source_url": "https://m.search.naver.com/search.naver?where=nexearch&query=%EC%84%A0%EB%B6%88%ED%8F%B0+396+%EC%9A%94%EA%B8%88%EC%A0%9C",
             "viewport": "390x844",
-            "screenshot_sha256": "3e65bf22114e1ee5db6f426258b1a49acca5c4ca6f3b2e5fea20d9dcd56f6bf3",
+            "screenshot_sha256": "1a7d6b80cae765c7195be53d4b948968d339ca54c62591d02120c04e49b4eee3",
             "screenshot_artifact_name": "선불폰-396-요금제.png",
             "browser": "playwright-chromium",
             "device": "mobile-emulation",
@@ -3942,48 +3942,48 @@
           "results": [
             {
               "rank": 1,
-              "blog_id": "nn6630",
-              "post_id": "224519832989",
-              "post_url": "https://blog.naver.com/nn6630/224519832989",
+              "blog_id": "breed1344",
+              "post_id": "224518927308",
+              "post_url": "https://blog.naver.com/breed1344/224518927308",
               "owner": null,
               "feed_rank": 4,
-              "title": "앤텔레콤 요금제 추천, KT·LG 선불폰 무제한 요금제 특징과 선택 기준"
+              "title": "영통선불폰 396이냐 459냐, 한식당 사장이 비교하고 고른 선불 요금제"
             },
             {
               "rank": 2,
-              "blog_id": "ohmobile",
-              "post_id": "224521144027",
-              "post_url": "https://blog.naver.com/ohmobile/224521144027",
+              "blog_id": "kim116477",
+              "post_id": "224521849972",
+              "post_url": "https://blog.naver.com/kim116477/224521849972",
               "owner": null,
               "feed_rank": 5,
-              "title": "NFC 지원 KT 바로유심 선불폰 개통 앤텔레콤 396 무제한 요금제 온라인 신청 방법"
+              "title": "선불폰 데이터 한 달 10GB면 충분할까? 396·459·464 요금제 선택 기준"
             },
             {
               "rank": 3,
-              "blog_id": "wavata",
-              "post_id": "224517063688",
-              "post_url": "https://blog.naver.com/wavata/224517063688",
+              "blog_id": "haneul8500",
+              "post_id": "224521743588",
+              "post_url": "https://blog.naver.com/haneul8500/224521743588",
               "owner": null,
               "feed_rank": 6,
-              "title": "선불폰 무제한 요금제 비교 정리 및 개통절차(KT, LG)"
+              "title": "선불폰 요금제 추천, 데이터 사용량별로 1고르는 법 (396·459 비교)"
             },
             {
               "rank": 4,
-              "blog_id": "it_mama",
-              "post_id": "224520181790",
-              "post_url": "https://blog.naver.com/it_mama/224520181790",
+              "blog_id": "ysjsh3910",
+              "post_id": "224520300893",
+              "post_url": "https://blog.naver.com/ysjsh3910/224520300893",
               "owner": null,
               "feed_rank": 7,
-              "title": "KT선불폰 앤텔레콤 396 요금제 가격 및 첫 충전 비용 편의점 바로유심 셀프개통 방법"
+              "title": "앤텔레콤 요금제 추천, KT·LG 선불폰 무제한 요금제 비교"
             },
             {
               "rank": 5,
-              "blog_id": "cjbpx0",
-              "post_id": "224521126297",
-              "post_url": "https://blog.naver.com/cjbpx0/224521126297",
+              "blog_id": "ntelecom_hj",
+              "post_id": "224520951568",
+              "post_url": "https://blog.naver.com/ntelecom_hj/224520951568",
               "owner": null,
               "feed_rank": 8,
-              "title": "성남선불폰 앤텔레콤 KT LG 요금제 차이점과 온라인 셀프개통 방법"
+              "title": "선불폰 데이터 무제한 요금제, 다 써도 끊기지 않는 선불 요금제 고르는 법 (데이터 유심 포함)"
             }
           ]
         }
@@ -4004,17 +4004,17 @@
         {
           "query": "KT바로유심",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:04.852989+09:00"
+          "observed_at": "2026-12-18T19:41:17.648259+09:00"
         },
         {
           "query": "바로유심",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:18.674055+09:00"
+          "observed_at": "2026-12-18T19:41:32.227739+09:00"
         },
         {
           "query": "KT바로유심 개통",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:31.475550+09:00"
+          "observed_at": "2026-12-18T19:41:45.417840+09:00"
         }
       ],
       "matches": {
@@ -4047,17 +4047,17 @@
         {
           "query": "LG모두의 원칩",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:44.221384+09:00"
+          "observed_at": "2026-12-18T19:41:58.620870+09:00"
         },
         {
           "query": "모두의 원칩",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:32:56.735839+09:00"
+          "observed_at": "2026-12-18T19:42:11.830514+09:00"
         },
         {
           "query": "LG원칩 개통",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:09.406228+09:00"
+          "observed_at": "2026-12-18T19:42:25.044786+09:00"
         }
       ],
       "matches": {
@@ -4090,17 +4090,17 @@
         {
           "query": "태블릿소유자회원번호",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:21.611399+09:00"
+          "observed_at": "2026-12-18T19:42:37.509486+09:00"
         },
         {
           "query": "태블릿 소유자 회원번호",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:33.844676+09:00"
+          "observed_at": "2026-12-18T19:42:49.958872+09:00"
         },
         {
           "query": "태블릿소유자회원번호 입력",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:46.195624+09:00"
+          "observed_at": "2026-12-18T19:43:02.439742+09:00"
         }
       ],
       "matches": {
@@ -4133,17 +4133,17 @@
         {
           "query": "다이소 유심",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:33:58.330259+09:00"
+          "observed_at": "2026-12-18T19:43:14.869127+09:00"
         },
         {
           "query": "다이소 선불유심",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:10.599698+09:00"
+          "observed_at": "2026-12-18T19:43:28.214631+09:00"
         },
         {
           "query": "다이소 유심 개통",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:23.242920+09:00"
+          "observed_at": "2026-12-18T19:43:41.288766+09:00"
         }
       ],
       "matches": {
@@ -4176,17 +4176,17 @@
         {
           "query": "선불폰 개통",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:35.853350+09:00"
+          "observed_at": "2026-12-18T19:43:54.210692+09:00"
         },
         {
           "query": "선불폰 셀프개통",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:34:48.517861+09:00"
+          "observed_at": "2026-12-18T19:44:07.277744+09:00"
         },
         {
           "query": "선불폰 비대면 개통",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:00.818911+09:00"
+          "observed_at": "2026-12-18T19:44:19.842847+09:00"
         }
       ],
       "matches": {
@@ -4219,17 +4219,17 @@
         {
           "query": "요금미납 선불폰",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:13.388389+09:00"
+          "observed_at": "2026-12-18T19:44:32.620329+09:00"
         },
         {
           "query": "미납정지 선불폰",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:25.602629+09:00"
+          "observed_at": "2026-12-18T19:44:44.990477+09:00"
         },
         {
           "query": "휴대폰 정지 선불폰",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:38.255880+09:00"
+          "observed_at": "2026-12-18T19:44:57.895374+09:00"
         }
       ],
       "matches": {
@@ -4262,17 +4262,17 @@
         {
           "query": "편의점 선불유심",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:35:50.777923+09:00"
+          "observed_at": "2026-12-18T19:45:10.785784+09:00"
         },
         {
           "query": "편의점 유심 개통",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:03.629253+09:00"
+          "observed_at": "2026-12-18T19:45:24.063022+09:00"
         },
         {
           "query": "선불유심 구매",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:16.057951+09:00"
+          "observed_at": "2026-12-18T19:45:37.044236+09:00"
         }
       ],
       "matches": {
@@ -4305,17 +4305,17 @@
         {
           "query": "앤텔레콤 396",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:29.538866+09:00"
+          "observed_at": "2026-12-18T19:45:50.790616+09:00"
         },
         {
           "query": "KT 396 요금제",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:41.335613+09:00"
+          "observed_at": "2026-12-18T19:46:02.878538+09:00"
         },
         {
           "query": "선불폰 396 요금제",
           "status": "PARTIAL",
-          "observed_at": "2026-12-18T11:36:53.380409+09:00"
+          "observed_at": "2026-12-18T19:46:15.230508+09:00"
         }
       ],
       "matches": {
@@ -5011,7 +5011,17 @@
     },
     {
       "group": "LG모두의 원칩",
-      "query": "모두의 원칩 알뜰폰",
+      "query": "모두의 원칩 셀프개통",
+      "sources": [
+        "모두의 원칩"
+      ],
+      "source": "observed_visible_naver_related_search",
+      "status": "PROPOSED",
+      "note": "네이버 화면에서 발견한 검색어 후보. 운영자 승인 전까지 정기 검색에 포함하지 않음"
+    },
+    {
+      "group": "LG모두의 원칩",
+      "query": "모두의 원칩 요금제",
       "sources": [
         "모두의 원칩"
       ],
@@ -5051,7 +5061,7 @@
     },
     {
       "group": "LG모두의 원칩",
-      "query": "모두의원칩 셀프개통",
+      "query": "모두의원칩 알뜰폰",
       "sources": [
         "모두의 원칩"
       ],
@@ -5111,16 +5121,6 @@
     },
     {
       "group": "LG모두의 원칩",
-      "query": "프리티 모두의 원칩",
-      "sources": [
-        "모두의 원칩"
-      ],
-      "source": "observed_visible_naver_related_search",
-      "status": "PROPOSED",
-      "note": "네이버 화면에서 발견한 검색어 후보. 운영자 승인 전까지 정기 검색에 포함하지 않음"
-    },
-    {
-      "group": "LG모두의 원칩",
       "query": "홍콩 마카오 유심",
       "sources": [
         "모두의 원칩"
@@ -5151,7 +5151,7 @@
     },
     {
       "group": "다이소 유심",
-      "query": "다이소 선불 유심 가격",
+      "query": "다이소 선불유심 가격",
       "sources": [
         "다이소 선불유심"
       ],
@@ -5182,6 +5182,16 @@
     {
       "group": "다이소 유심",
       "query": "다이소 선불유심 개통시간",
+      "sources": [
+        "다이소 선불유심"
+      ],
+      "source": "observed_visible_naver_related_search",
+      "status": "PROPOSED",
+      "note": "네이버 화면에서 발견한 검색어 후보. 운영자 승인 전까지 정기 검색에 포함하지 않음"
+    },
+    {
+      "group": "다이소 유심",
+      "query": "다이소 선불유심 개통하는법",
       "sources": [
         "다이소 선불유심"
       ],
@@ -5232,16 +5242,6 @@
     {
       "group": "다이소 유심",
       "query": "다이소 선불유심 코너",
-      "sources": [
-        "다이소 선불유심"
-      ],
-      "source": "observed_visible_naver_related_search",
-      "status": "PROPOSED",
-      "note": "네이버 화면에서 발견한 검색어 후보. 운영자 승인 전까지 정기 검색에 포함하지 않음"
-    },
-    {
-      "group": "다이소 유심",
-      "query": "다이소 선불폰",
       "sources": [
         "다이소 선불유심"
       ],
@@ -5362,7 +5362,7 @@
     "status": "PENDING",
     "ready": false,
     "complete": false,
-    "slot_at_kst": "2026-12-18T14:00:00+09:00",
+    "slot_at_kst": "2026-12-19T09:00:00+09:00",
     "assignments": [],
     "unassigned": [
       "건호",
@@ -5375,7 +5375,7 @@
   },
   "errors": [],
   "evidence": {
-    "local_directory": "monitor-evidence/2026-12-18_113204",
+    "local_directory": "monitor-evidence/2026-12-18_194117",
     "contains_raw_html": false,
     "public_upload_default": false
   }
